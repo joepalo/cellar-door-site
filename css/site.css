@@ -123,7 +123,8 @@ footer .small { font-size: 13px; color: var(--muted); margin: 4px 0; }
 
 @media (max-width: 860px) {
   .hero .wrap, .feature, .about { grid-template-columns: 1fr; }
-  .hero .badge { width: 240px; order: -1; justify-self: start; }
+  .hero .badge { width: 150px; order: -1; justify-self: start; margin-bottom: -10px; }
+  .hero .wrap { padding-top: 52px; padding-bottom: 60px; gap: 24px; }
   .cols { grid-template-columns: 1fr; }
   .cols > * + * { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
   .steps { grid-template-columns: 1fr 1fr; }
