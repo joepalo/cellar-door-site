@@ -184,3 +184,6 @@ label:has(> input[type=checkbox]) { display: inline-flex; align-items: center; g
   .doc figure.shots .phones, .doc figure.shots .phones.n2, .doc figure.shots .phones.n3 { justify-content: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 4px 2px 12px; }
   .doc figure.shots .phones img, .doc figure.shots .phones.n2 img, .doc figure.shots .phones.n3 img { flex: 0 0 72%; width: 72%; max-width: 260px; margin-top: 0 !important; scroll-snap-align: start; }
 }
+
+.prose { max-width: 68ch; }
+.prose p { font-size: 17px; }

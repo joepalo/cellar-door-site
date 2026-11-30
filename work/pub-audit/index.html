@@ -42,81 +42,59 @@
     <h1>Pub Audit: building a pub walk-round app with AI, between shifts</h1>
     <div class="meta">
       <div><b>Role</b>Product owner, designer and tester, working with AI</div>
-      <div><b>Built with</b>Claude, plain HTML, CSS and JavaScript, GitHub Pages</div>
+      <div><b>Built with</b>Claude and Codex, plain HTML, CSS and JavaScript, GitHub Pages</div>
       <div><b>Status</b><a href="https://audit.cellardoorhospitality.co.uk/">Live</a>, free, works offline</div>
     </div>
   </header>
 
   <h2>The problem</h2>
-  <p>Every pub gets audited: by area managers, by environmental health, by licensing officers, by fire inspectors. Most GMs also do their own walk-round. But the tools are usually a company spreadsheet, a clipboard, or an expensive system tied to one pub group.</p>
-  <p>I wanted something I'd use myself:</p>
-  <ul>
-    <li>A proper front and back of house audit, on my phone.</li>
-    <li>It tells me what the law actually says.</li>
-    <li>It takes photos as evidence.</li>
-    <li>It turns the problems into an action plan with deadlines.</li>
-    <li>It works in a cellar with no signal.</li>
-  </ul>
-  <p>It also had to belong to no one's company and hold no one's data.</p>
+  <p>Pubs get inspected by a lot of people. Area managers, environmental health and licensing officers all turn up at some point, and most GMs do their own walk-round on top. Pub groups have systems for this. Independents usually have a clipboard, if that.</p>
+  <p>I wanted a proper front and back of house audit on my phone that told me what the law actually says. It needed to take photos, turn problems into jobs with deadlines, and work in a cellar with no signal. It also had to belong to no one's company and hold no one's data.</p>
 
   <h2>What it does</h2>
   <figure>
     <div class="phones">
-      <img src="../../img/pub-audit-overview.webp" alt="Audit overview with a critical issue, the comparison with the last audit, and section scores" width="390" height="844" loading="lazy">
-      <img src="../../img/pub-audit-section.webp" alt="Fire safety checks with Law and Critical stamps and Yes, Partly, No, N/A answers" width="390" height="844" loading="lazy">
-      <img src="../../img/pub-audit-report.webp" alt="The printable report with the Cellar Door letterhead" width="390" height="844" loading="lazy">
+      <img src="../../img/screens/audit-overview.webp" alt="Audit overview with a critical issue, the comparison with the last audit, and section scores" width="720" height="1480" loading="lazy">
+      <img src="../../img/screens/audit-kitchen.webp" alt="Kitchen checks marked as legal requirements, with Yes, Partly, No and N/A answers and notes" width="720" height="1480" loading="lazy">
+      <img src="../../img/screens/audit-actions.webp" alt="Action plan with priority, owner, due date and status" width="720" height="1480" loading="lazy">
     </div>
-    <figcaption>The overview with the comparison against the last audit, a section of checks, and the printable report. All the data shown is a fictional sample pub.</figcaption>
+    <figcaption>The overview, the kitchen checks and the action plan. Everything shown is a made-up sample pub.</figcaption>
   </figure>
-  <ul>
-    <li><b>181 checks in 24 sections,</b> from the street outside to the cellar, the kitchen, fire safety, HR and the guest experience. Each check is marked as a legal requirement, good practice or pub standard, with the law it comes from and what "good" looks like.</li>
-    <li><b>England and Wales.</b> Checks that only apply in one country switch on and off, for example Wales's 65p minimum unit price and its compulsory food hygiene rating display.</li>
-    <li><b>Audit the whole site or just part of it:</b> food safety, licensing, health and safety, legal requirements only, or your own pick of sections.</li>
-    <li><b>Scores that mean something.</b> Yes, Partly and No score 2, 1 and 0, and N/A is left out. A failed critical item, such as a blocked fire exit, overrides the score: a pub isn't "Good" with a fire exit blocked.</li>
-    <li><b>Every No becomes an action,</b> with a deadline set by risk: critical items now, legal items within 7 days, good practice within 30.</li>
-    <li><b>Progress over time.</b> Each audit is compared with the last one for the same pub: what's fixed, what's new, and repeat issues.</li>
-    <li><b>Photos and a printable report,</b> ready to save as a PDF.</li>
-  </ul>
+  <p>There are 181 checks in 24 sections, starting on the pavement outside and ending in the letting rooms. Each one says whether it's a legal requirement, good practice or something guests notice, and the legal ones name the law. Checks that only apply in Wales, like the 65p minimum unit price, only show up for Welsh pubs.</p>
+  <p>You can audit the whole pub or one area. Every No goes on an action plan with a deadline based on risk: critical items straight away, legal ones within a week, the rest within a month. The next audit shows what got fixed and what keeps coming back. Reports and action plans download as PDFs to send round the team.</p>
+  <p>Since launch I've added a GP calculator, a tronc calculator that follows the tipping law, and six shift cards for opening, briefing, peak service, events, closing and putting things right with a guest.</p>
 
   <h2>How I built it with AI</h2>
-  <p>I used Claude as my build partner. It wrote the code, researched the law and drafted the content. My job was the brief, the decisions, the checking, and saying no.</p>
+  <p>Claude wrote the code and drafted the checks, legal research included. My job was deciding what it should do and checking what came back. A lot of the job was saying no.</p>
   <table>
     <thead><tr><th>Stage</th><th>What AI did</th><th>What I did</th></tr></thead>
     <tbody>
       <tr><td>Brief</td><td>Asked the questions that shaped it</td><td>Set the scope from running pubs: phone-first, offline, legal basis, photos, actions</td></tr>
-      <tr><td>Content</td><td>Drafted the checks and guidance, citing the law</td><td>Shaped them around how audits really run. I used company audit packs only to spot missing topics, never copying their wording, forms or scoring.</td></tr>
+      <tr><td>Content</td><td>Drafted the checks and guidance, citing the law</td><td>Shaped them around how audits really run. I looked at company audit packs only to spot missing topics. None of their wording, forms or scoring is in it.</td></tr>
       <tr><td>Build</td><td>Wrote the app, the scoring logic and the tests</td><td>Reviewed every version and chose what to change</td></tr>
       <tr><td>Design</td><td>Drew logo routes and applied the brand</td><td>Rejected the first identity as too "AI-looking", supplied vintage references, and picked the final route</td></tr>
-      <tr><td>Release</td><td>Codex configured DNS and HTTPS and checked the live and offline app.</td><td>Directed the launch and approved the setup.</td></tr>
+      <tr><td>Release</td><td>Codex set up the domain and HTTPS and checked the live app worked offline</td><td>Ran the launch and approved the setup</td></tr>
+      <tr><td>Review</td><td>Codex and Antigravity each did a separate QA review of the finished app</td><td>Sorted their findings into real problems and noise, and had them fixed</td></tr>
     </tbody>
   </table>
 
   <h2>Decisions that mattered</h2>
   <h3>Keep the data on the phone</h3>
-  <p>Audits, photos and actions are stored on the device. There’s no sign-up, and a backup file lets me move an audit to another device.</p>
-  <p>The trade-off is no syncing between devices or across a team. I've written that down as the next big step, not hidden it.</p>
-  <h3>Critical beats average</h3>
-  <p>A plain average can score 90% with a fire exit blocked. That's the most dangerous number an audit can show. So from the start, a failed critical item overrides the rating and sits at the top of the report, and it gets an "immediately" deadline.</p>
-  <h3>Old pub ephemera, redrawn from scratch</h3>
-  <p>The brand draws on 1950s to 70s pub ephemera: beer mats, pop labels and travel guides. When the first round of designs sat too close to real brands, I set a rule. Every piece must differ from any one reference in at least two of colour, type and layout, and never borrow a live drinks brand's look.</p>
-  <h3>Bold front door, quiet checklist</h3>
-  <p>The first branded version looked fun but not serious enough for something an inspector might read. So the loud brand lives on the website and the home screen. The working screens and the report look like a well-printed form instead: ruled lists, stamped labels and plain type.</p>
+  <p>Audits, photos and actions are stored on the device. There's no sign-up, and a backup file moves everything to another phone.</p>
+  <p>The catch is that nothing syncs between phones or across a team. That's the obvious next step if people want it.</p>
+  <h3>A blocked fire exit beats a good score</h3>
+  <p>A plain average can give a pub 90% with a fire exit blocked, which is the most dangerous number an audit can show. So a failed critical item overrides the rating. It goes to the top of the report and has to be fixed straight away.</p>
+  <h3>Where the look came from</h3>
+  <p>The brand borrows from old pub beer mats and labels from the 1950s to the 70s. The first designs got too close to real brands, so I made a rule: every piece has to differ from anything it's based on in at least two of colour, type and layout. No live drinks brand gets copied.</p>
+  <p>The first branded version of the app looked fun, but too playful for something an inspector might read. Now the bright colours stay on the website and the home screen. The checklist and the report look more like a well-printed form.</p>
 
   <h2>Testing</h2>
-  <ul>
-    <li><b>32 unit tests</b> on the scoring, scope and comparison logic, and the GP, tronc and shift card maths.</li>
-    <li><b>Live browser checks</b> confirmed HTTPS, an offline reload and opening the New audit screen while offline.</li>
-    <li><b>Readability.</b> The primary controls and answer buttons have a minimum height of 44 pixels.</li>
-  </ul>
+  <p>There are 32 automated tests on the scoring and the GP, tronc and shift card maths, plus browser tests that run every screen on 320 and 390 pixel phones. Everything you tap is at least 44 pixels high.</p>
+  <p>The most useful testing was the two separate AI reviews. Each one found things the other missed. Antigravity spotted that the Welsh no-smoking rules had been replaced in 2021, and that small pubs had been marked as failing a recycling law that doesn't apply to them until 2027.</p>
 
   <h2>Result</h2>
-  <blockquote>A free, working audit app on its own domain, built in my spare time around running a pub, by directing AI rather than writing the code by hand.</blockquote>
-  <p>What I'd do next:</p>
-  <ul>
-    <li>Get feedback from other GMs.</li>
-    <li>Publish it on Google Play.</li>
-    <li>Then, if there's demand, add team accounts so an area manager can see every site.</li>
-  </ul>
+  <p>It's a free, working audit app on its own domain, built in my spare time around running a pub. I didn't write the code by hand. I directed the AI that did.</p>
+  <p>Next, I want other GMs to try it on a real walk-round and tell me what's wrong with it. The Android version is built and waiting for Google Play. If there's demand after that, team accounts would let an area manager see every site.</p>
 
   <div class="actions">
     <a class="btn main" href="https://audit.cellardoorhospitality.co.uk/">Try Pub Audit</a>
