@@ -169,3 +169,10 @@ footer .small { font-size: 13px; color: var(--muted); margin: 4px 0; }
 
 /* Paper grain: a CC0 paper scan (ambientCG Paper001), flattened to a fine grain in the brand cream */
 body { background: var(--paper) url(../img/paper-grain.jpg) repeat; background-size: 640px 640px; }
+/* QA fixes, 30 Nov 2026 */
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.table-scroll table { margin: 0; }
+@media (max-width: 420px) { .doc table { font-size: 13px; } .doc th, .doc td { padding-left: 4px; padding-right: 4px; } }
+input[type=checkbox] { width: 22px; height: 22px; accent-color: var(--ink); vertical-align: middle; }
+label:has(> input[type=checkbox]) { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; }
