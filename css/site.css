@@ -181,8 +181,8 @@ label:has(> input[type=checkbox]) { display: inline-flex; align-items: center; g
 .doc h1 { font-family: var(--slab); font-weight: 400; font-size: clamp(32px, 5vw, 48px); line-height: 1.08; letter-spacing: -0.01em; }
 .doc h2 { font-family: var(--sans); font-weight: 700; font-size: clamp(22px, 3vw, 26px); line-height: 1.2; margin-top: 44px; }
 @media (max-width: 640px) {
-  .doc figure.shots .phones, .doc figure.shots .phones.n2, .doc figure.shots .phones.n3 { justify-content: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 4px 2px 12px; }
-  .doc figure.shots .phones img, .doc figure.shots .phones.n2 img, .doc figure.shots .phones.n3 img { flex: 0 0 72%; width: 72%; max-width: 260px; margin-top: 0 !important; scroll-snap-align: start; }
+  .doc figure .phones, .doc figure .phones.n2, .doc figure .phones.n3 { justify-content: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 4px 2px 12px; }
+  .doc figure .phones img, .doc figure .phones.n2 img, .doc figure .phones.n3 img { flex: 0 0 72%; width: 72%; max-width: 260px; margin-top: 0 !important; scroll-snap-align: start; }
 }
 
 .prose { max-width: 68ch; }
