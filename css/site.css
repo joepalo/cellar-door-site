@@ -136,3 +136,11 @@ footer .small { font-size: 13px; color: var(--muted); margin: 4px 0; }
   section.block { padding: 52px 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+/* Landing pages */
+.doc .lead { font-size: 19px; color: var(--muted); margin-top: 10px; }
+.doc .actions { margin: 22px 0 8px; }
+.doc ul li, .doc ol li { margin: 6px 0; }
+.doc h3 + .muted { margin-top: -6px; }
+.top nav { flex-wrap: wrap; }
+@media (max-width: 560px) { .top nav { gap: 10px 14px; font-size: 15px; } }
