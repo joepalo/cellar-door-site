@@ -176,3 +176,11 @@ body { background: var(--paper) url(../img/paper-grain.jpg) repeat; background-s
 @media (max-width: 420px) { .doc table { font-size: 13px; } .doc th, .doc td { padding-left: 4px; padding-right: 4px; } }
 input[type=checkbox] { width: 22px; height: 22px; accent-color: var(--ink); vertical-align: middle; }
 label:has(> input[type=checkbox]) { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; }
+/* Design brief, 30 Nov 2026 */
+.contact a.big { font-size: clamp(17px, 5.2vw, 34px); line-height: 1.2; word-break: normal; overflow-wrap: normal; }
+.doc h1 { font-family: var(--slab); font-weight: 400; font-size: clamp(32px, 5vw, 48px); line-height: 1.08; letter-spacing: -0.01em; }
+.doc h2 { font-family: var(--sans); font-weight: 700; font-size: clamp(22px, 3vw, 26px); line-height: 1.2; margin-top: 44px; }
+@media (max-width: 640px) {
+  .doc figure.shots .phones, .doc figure.shots .phones.n2, .doc figure.shots .phones.n3 { justify-content: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 4px 2px 12px; }
+  .doc figure.shots .phones img, .doc figure.shots .phones.n2 img, .doc figure.shots .phones.n3 img { flex: 0 0 72%; width: 72%; max-width: 260px; margin-top: 0 !important; scroll-snap-align: start; }
+}
