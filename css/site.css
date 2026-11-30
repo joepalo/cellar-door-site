@@ -191,3 +191,8 @@ label:has(> input[type=checkbox]) { display: inline-flex; align-items: center; g
 
 .prose { max-width: 68ch; }
 .prose p { font-size: 17px; }
+
+/* Guides hub */
+.doc .guide-list { list-style: none; padding: 0; margin: 20px 0; }
+.doc .guide-list li { padding: 16px 0; border-bottom: 1px solid var(--line); margin: 0; }
+.doc .guide-list b { font-size: 19px; }
