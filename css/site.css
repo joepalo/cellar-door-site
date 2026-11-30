@@ -166,3 +166,6 @@ footer .small { font-size: 13px; color: var(--muted); margin: 4px 0; }
 .flow > i { font-style: normal; font-weight: 700; color: var(--muted); white-space: nowrap; }
 .flow figcaption { flex-basis: 100%; font-size: 14px; color: var(--muted); margin-top: 6px; }
 @media (max-width: 560px) { .flow { flex-direction: column; align-items: stretch; } .flow > i { text-align: center; } .flow .step { flex: none; } }
+
+/* Paper grain: a CC0 paper scan (ambientCG Paper001), flattened to a fine grain in the brand cream */
+body { background: var(--paper) url(../img/paper-grain.jpg) repeat; background-size: 640px 640px; }
