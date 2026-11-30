@@ -4,11 +4,15 @@
 @font-face { font-family: "Work Sans"; src: url(../fonts/WorkSans-SemiBold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
 @font-face { font-family: "Work Sans"; src: url(../fonts/WorkSans-Bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
 
+/* Size-matched stand-ins, so text doesn't jump when the real fonts arrive */
+@font-face { font-family: "Work Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"), local("Liberation Sans"); font-weight: 400; size-adjust: 112.5%; ascent-override: 82.7%; descent-override: 21.6%; line-gap-override: 0%; }
+@font-face { font-family: "Work Sans Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"), local("Liberation Sans Bold"); font-weight: 600 700; size-adjust: 104.8%; ascent-override: 88.7%; descent-override: 23.2%; line-gap-override: 0%; }
+@font-face { font-family: "Alfa Slab Fallback"; src: local("Times New Roman Bold"), local("TimesNewRomanPS-BoldMT"), local("Liberation Serif Bold"); size-adjust: 124.1%; ascent-override: 83.4%; descent-override: 26.8%; line-gap-override: 0%; }
 :root {
   --ink: #1C1F24; --muted: #5A5246; --line: #DCCFB8; --paper: #F4ECDD; --raised: #FFFBF2; --sunken: #EADFCB;
   --mustard: #F2BC42; --pink: #C84B7A; --pink-text: #8C2852; --orange: #EE7D2C; --focus: #2F6F9F;
-  --slab: "Alfa Slab One", Rockwell, Georgia, serif;
-  --sans: "Work Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --slab: "Alfa Slab One", "Alfa Slab Fallback", Rockwell, Georgia, serif;
+  --sans: "Work Sans", "Work Sans Fallback", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --wrap: 1080px;
 }
 * { box-sizing: border-box; }
