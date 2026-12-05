@@ -38,7 +38,7 @@ Copy the structure of an existing landing page, and make sure it has:
 - exactly one `<h1>`, alt text on meaningful images, and `alt=""` on decorative ones
 - links in the nav or footer, and an entry in `sitemap.xml`
 
-Then check it at 390 px and 320 px wide (nothing should scroll sideways), check every internal link returns 200, `git pull`, commit with a clear message, and push to `main`.
+Then check it at 390 px and 320 px wide (nothing should scroll sideways), check every internal link returns 200, fetch the latest remote, commit on a scoped branch with a clear message, and open a pull request. Merge only with Joe's release approval.
 
 ## Design rules (brand)
 
@@ -48,3 +48,6 @@ Then check it at 390 px and 320 px wide (nothing should scroll sideways), check 
 - Background: a subtle paper grain (`img/paper-grain.jpg`, made from a CC0 ambientCG texture).
 - No characters, mascots, stock photos of people or AI-generated imagery. Type and pattern only.
 - Writing: plain UK English, sentence case, short sentences, no hype. Sign-off: "Built from the other side of the bar".
+
+## Coordinated development
+Before starting, read the current private coordination materials supplied by Joe, claim the scoped task, fetch the current remote, and use a separate branch/worktree. Never modify another agent's assigned files or shared checkout. Publish a uniquely named dated handover with base SHA, branch, changes, tests, gaps and next action; use issues and pull requests for review. Do not expose private coordination details in public repositories. Do not merge or push public release changes to main without Joe's explicit approval for that release. No force pushes or destructive resets. If coordination materials are inaccessible, ask Joe or Francois for the current task scope rather than guessing.
