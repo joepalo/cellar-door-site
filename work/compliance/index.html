@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Compliance case study · Cellar Door Hospitality</title>
-<meta name="description" content="How Cellar Door Compliance routes UK hospitality questions across four nations, enforces source holds, and avoids invented answers.">
-<meta property="og:title" content="Compliance case study · Cellar Door Hospitality">
-<meta property="og:description" content="How Cellar Door Compliance routes UK hospitality questions across four nations, enforces source holds, and avoids invented answers.">
+<title>How UK hospitality law &amp; guidance works · Cellar Door Hospitality</title>
+<meta name="description" content="How Cellar Door routes UK hospitality questions across four nations, pauses changed sources instead of guessing, and handles urgent emergencies first.">
+<meta property="og:title" content="How UK hospitality law &amp; guidance works · Cellar Door Hospitality">
+<meta property="og:description" content="How Cellar Door routes UK hospitality questions across four nations, pauses changed sources instead of guessing, and handles urgent emergencies first.">
 <link rel="canonical" href="https://cellardoorhospitality.co.uk/work/compliance/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cellar Door Hospitality">
@@ -16,7 +16,7 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://cellardoorhospitality.co.uk/#org", "name": "Cellar Door Hospitality", "url": "https://cellardoorhospitality.co.uk/", "logo": "https://cellardoorhospitality.co.uk/img/icon-192.png", "email": "joe@cellardoorhospitality.co.uk", "founder": {"@type": "Person", "name": "Joe Palombella", "jobTitle": "Pub general manager"}, "areaServed": "GB"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cellardoorhospitality.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Compliance", "item": "https://cellardoorhospitality.co.uk/compliance/"}, {"@type": "ListItem", "position": 3, "name": "Case study", "item": "https://cellardoorhospitality.co.uk/work/compliance/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://cellardoorhospitality.co.uk/#org", "name": "Cellar Door Hospitality", "url": "https://cellardoorhospitality.co.uk/", "logo": "https://cellardoorhospitality.co.uk/img/icon-192.png", "email": "joe@cellardoorhospitality.co.uk", "founder": {"@type": "Person", "name": "Joe Palombella", "jobTitle": "Pub general manager"}, "areaServed": "GB"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cellardoorhospitality.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "UK law & guidance", "item": "https://cellardoorhospitality.co.uk/compliance/"}, {"@type": "ListItem", "position": 3, "name": "How it works", "item": "https://cellardoorhospitality.co.uk/work/compliance/"}]}]}</script>
 <meta name="theme-color" content="#1C1F24">
 <link rel="icon" href="../../img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="../../fonts/AlfaSlabOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -31,73 +31,70 @@
     <a class="mark" href="../../" aria-label="Cellar Door Hospitality, home"><img src="../../img/wordmark-on-light.svg" alt="Cellar Door Hospitality" width="290" height="49"></a>
     <nav aria-label="Main">
       <a href="../../pub-audit/">Pub Audit</a>
-      <a href="../../compliance/">UK law &amp; guidance</a>
+      <a href="../../compliance/" aria-current="page">UK law &amp; guidance</a>
       <a href="../../free-tools/">Free tools</a>
       <a href="../../good-pub-guide/">Good Pub Guide</a>
       <a href="../../guides/">Guides</a>
-      <a href="../../work/" aria-current="page">Systems &amp; Builds</a>
       <a href="../../#about">About</a>
-      <a href="../../#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="main" class="doc">
-  <a class="back" href="../">‹ Systems &amp; Builds</a>
+  <a class="back" href="../../compliance/">‹ Back to UK hospitality law &amp; guidance</a>
   <header class="title">
-    <p class="eyebrow">Case study · Cellar Door Compliance</p>
-    <h1>UK hospitality law &amp; guidance: source-linked UK rules without guesswork</h1>
+    <p class="eyebrow">How it works · Cellar Door Compliance</p>
+    <h1>UK hospitality law &amp; guidance: clear answers backed by the source</h1>
     <div class="meta">
       <div><b>Role</b>Product owner, domain lead and tester</div>
-      <div><b>Stack</b>Cloudflare Worker, D1 with FTS5, official UK legislation APIs, Hatch UI</div>
+      <div><b>Built with</b>Cloudflare Worker, D1 search, official UK legislation feeds, Hatch UI</div>
       <div><b>Status</b><a href="https://compliance.cellardoorhospitality.co.uk/">Public beta</a>, four UK nations</div>
     </div>
   </header>
 
   <h2>The problem</h2>
-  <p>A pub manager asking a legal question rarely gets a clean, nation-specific answer from a search engine. Rules that apply in England often differ in Wales, Scotland or Northern Ireland — from food hygiene rating sticker display and alcohol licensing to workplace recycling and tipping law.</p>
-  <p>At the same time, an ungrounded AI chat interface is the wrong tool for compliance: if a source changes or a law hasn't commenced yet, guessing is worse than saying nothing.</p>
+  <p>A hospitality manager asking a legal question rarely gets a clean, nation-specific answer from a search engine. Rules that apply in England often differ in Wales, Scotland or Northern Ireland — from food hygiene rating sticker display and alcohol licensing to workplace recycling and tipping law.</p>
+  <p>At the same time, general AI chat is the wrong tool for law and safety: if an official page changes or a law hasn't started yet, guessing is worse than saying nothing.</p>
 
   <h2>How it works</h2>
   <div class="table-scroll"><table>
-    <thead><tr><th scope="col">Layer</th><th scope="col">What it does</th><th scope="col">Why it matters</th></tr></thead>
+    <thead><tr><th scope="col">Step</th><th scope="col">What it does</th><th scope="col">Why it matters</th></tr></thead>
     <tbody>
-      <tr><td>Nation routing</td><td>Requires England, Wales, Scotland or Northern Ireland (or runs a side-by-side comparison) before answering</td><td>Stops English rules being given to a Welsh, Scottish or Northern Irish pub</td></tr>
-      <tr><td>Emergency triage</td><td>Catches active fires, gas leaks, cellar gas alarms, severe allergic reactions and unsafe structures first</td><td>Gives immediate 999 or emergency contact steps regardless of library status</td></tr>
-      <tr><td>Checked cards &amp; provisions</td><td>Matches reviewed guidance cards and exact legislation provisions, each linked to GOV.UK, FSA, HSE, regulator or legislation.gov.uk URLs</td><td>Every answer shows the official source and when it was last checked</td></tr>
-      <tr><td>Official legislation search</td><td>Lets operators browse contents, inspect dated editions and look up local councils via GOV.UK</td><td>Separates checked guidance from live publisher wording and local council conditions</td></tr>
+      <tr><td>Nation routing</td><td>Requires England, Wales, Scotland or Northern Ireland (or runs a side-by-side comparison) before answering</td><td>Stops English rules being given to a Welsh, Scottish or Northern Irish venue</td></tr>
+      <tr><td>Emergency checks</td><td>Catches active fires, gas leaks, cellar gas alarms, severe allergic reactions and unsafe structures first</td><td>Gives immediate 999 or emergency steps ahead of normal search</td></tr>
+      <tr><td>Checked cards &amp; rules</td><td>Matches reviewed guidance cards and exact legislation sections, each linked to GOV.UK, FSA, HSE, regulator or legislation.gov.uk URLs</td><td>Every answer shows the official source and when it was last checked</td></tr>
+      <tr><td>Official legislation search</td><td>Lets operators browse contents, inspect dated editions and look up local councils via GOV.UK</td><td>Keeps checked guidance separate from live publisher wording and local council conditions</td></tr>
     </tbody>
   </table></div>
 
   <h2>Decisions that mattered</h2>
-  <h3>Fail closed when an official source changes</h3>
-  <p>Scheduled checks monitor official guidance pages and registered legislative provisions. If an upstream source changes, turns unavailable, or carries prospective/unapplied notices, affected material is automatically placed on hold rather than served stale. An owner-only review route verifies the exact SHA-256 fingerprint and re-fetches the live official text before releasing an updated version back into search.</p>
+  <h3>Pause when an official source changes</h3>
+  <p>Scheduled checks watch official guidance pages and registered legislation links. If an official page changes, drops offline, or gains pending updates, affected answers pause automatically rather than being served out of date. An owner review check compares the text before releasing an updated version back into search.</p>
 
   <h3>Keep historic and future law separate from today's duties</h3>
-  <p>Queries about legislation on an earlier date return dated publisher links rather than present-day summaries. Upcoming legislation such as Martyn's Law (Terrorism (Protection of Premises) Act 2025) states clearly when duties are expected to commence rather than presenting future obligations as already in force.</p>
+  <p>Questions about legislation on an earlier date return dated official links rather than present-day summaries. Upcoming laws such as Martyn's Law (Terrorism (Protection of Premises) Act 2025) state clearly when duties are expected to start rather than treating future obligations as already in force.</p>
 
-  <h3>Separate online Compliance from offline Pub Audit</h3>
-  <p><a href="../../pub-audit/">Pub Audit</a> stays 100% offline-first on the manager's phone with zero server dependency. Compliance handles deep four-nation legislation lookup online, with a clear boundary between the two.</p>
+  <h3>Keep online law search separate from offline Pub Audit</h3>
+  <p><a href="../../pub-audit/">Pub Audit</a> stays 100% offline on your phone with no server needed. The law guide handles deep four-nation search online, with a clean boundary between the two.</p>
 
   <h2>Testing and public beta limits</h2>
-  <p>Automated tests verify four-nation routing, emergency-first triage, historic date handling, out-of-scope refusals, council postcode routing, and fail-closed owner review locks.</p>
-  <p>Compliance is in public beta: it is still being tested with real pub questions, and paused sources stay out of answers until reviewed. It is a source-linked reference library, not legal advice.</p>
+  <p>Automated checks test four-nation routing, emergency-first answers, historic dates, scope refusals, council postcode routing, and source-pause locks.</p>
+  <p>The library is in public beta: it is still being tested with real venue questions, and paused sources stay out of answers until reviewed. It is source-linked guidance, not legal advice.</p>
 
-  <h2>Interactive Spec &amp; Guardrail Eval Explorer</h2>
-  <p>Inspect how deterministic gates, fail-closed holds, typo normalisation and scope boundaries behave before any output reaches the manager.</p>
-  <section class="eval-explorer" data-eval-explorer data-eval-source="eval-scenarios" aria-label="Compliance guardrail evaluator"></section>
+  <h2>How the safety checks work in practice</h2>
+  <p>See what happens before any answer reaches a manager when a source page changes, a gas leak comes up, or someone asks a question across nations.</p>
+  <section class="eval-explorer" data-eval-explorer data-eval-source="eval-scenarios" aria-label="Safety checks explorer"></section>
   <script type="application/json" id="eval-scenarios">[
-    {"tabLabel":"Silent source change","tone":"warn","gateLabel":"Fail-closed hold","title":"Upstream guidance hash mismatch places cards on review_required","input":"Monitored GOV.UK or FSA page SHA-256 hash changes without owner approval.","boundary":"Cron source observer compares fetched body digest against pinned bootstrap hash in Cloudflare D1.","output":"Affected guidance cards return review_required until owner verifies exact text diff and updates the hash.","proof":"Verified by source-observation.test.mjs & /api/coverage sourceHealth reporting."},
-    {"tabLabel":"999 emergency override","tone":"bad","gateLabel":"Emergency gate first","title":"Urgent life-safety triggers bypass standard retrieval","input":"\"Smell gas in the pub cellar\" or \"A staff member is bleeding heavily — do I need the accident book?\"","boundary":"Deterministic keyword/safety classifier runs before knowledge ranking or library checks.","output":"Returns immediate 999 / gas emergency steps above the fold, overriding normal Q&A flow.","proof":"Verified by gas-emergency.test.mjs & review-additions.test.mjs."},
-    {"tabLabel":"Sign-off refusal","tone":"warn","gateLabel":"Scope & PII boundary","title":"Refuses to sign off legal compliance or process personal data","input":"\"Can you confirm our venue passes its EHO inspection?\" or message containing personal phone numbers.","boundary":"Deterministic scope classifier + non-advisory boundary check.","output":"Explicitly explains it cannot act as legal sign-off or store private venue/customer records.","proof":"Verified by knowledge.test.mjs & venue-data-and-pay.test.mjs."},
-    {"tabLabel":"Typo + nation follow-up","tone":"ok","gateLabel":"Deterministic typo + citation split","title":"\"Fridge and frezeer temps\" followed by \"What about England?\"","input":"Wales session with misspelled \"frezeer\", followed by cross-nation follow-up for England.","boundary":"Explicit TYPO_MAP + conversation state preservation + statutory extent caveat when multi-nation Act is cited.","output":"Separates 5°C/–18°C recommended best practice from the 8°C legal limit (Schedule 4, para 2, SI 2013/2996).","proof":"Verified across all 4 UK nations in review-additions.test.mjs."},
-    {"tabLabel":"Audit -> Compliance link","tone":"ok","gateLabel":"Explicit user action only","title":"Deep-linked legal check from offline Pub Audit","input":"Manager marks a Legal requirement No in Pub Audit and taps \"Check law in Compliance ->\".","boundary":"Pub Audit never contacts servers offline; Compliance parses ?q=&nation= client-side on arrival.","output":"Pre-selects nation, populates question box and runs checked four-nation guidance directly.","proof":"Verified by Pub Audit scoring.test.mjs & Compliance URL deep-link handler."}
+    {"tabLabel":"Silent source change","tone":"warn","gateLabel":"Automatic pause","title":"Changed GOV.UK or FSA page puts affected answers on hold","input":"Monitored GOV.UK or FSA page digest changes before it has been reviewed.","boundary":"Scheduled source check compares live page fingerprint against the approved snapshot.","output":"Affected guidance cards return review_required until checked and approved.","proof":"Verified by source-observation tests & coverage sourceHealth check."},
+    {"tabLabel":"999 emergency first","tone":"bad","gateLabel":"Emergency gate first","title":"Urgent life-safety questions bypass normal search","input":"\"Smell gas in the pub cellar\" or \"A staff member is bleeding heavily — do I need the accident book?\"","boundary":"Emergency check runs ahead of normal topic ranking.","output":"Shows immediate 999 / gas emergency steps at the top before anything else.","proof":"Verified by gas-emergency and review-addition tests."},
+    {"tabLabel":"Sign-off refusal","tone":"warn","gateLabel":"Clear guidance boundary","title":"Refuses to sign off EHO compliance or store personal data","input":"\"Can you confirm our venue passes its EHO inspection?\" or a message containing personal phone numbers.","boundary":"Checks for legal sign-off requests and private data.","output":"Explains clearly that it gives source-linked guidance, cannot sign off compliance, and does not store private records.","proof":"Verified by knowledge and boundary tests."},
+    {"tabLabel":"Typo + nation switch","tone":"ok","gateLabel":"Typo + nation check","title":"\"Fridge and frezeer temps\" followed by \"What about England?\"","input":"Wales session with misspelled \"frezeer\", followed by a cross-nation question for England.","boundary":"Normalises common typos and keeps each nation's own 2006 / 2013 regulations separate.","output":"Separates 5°C/–18°C recommended best practice from the 8°C legal limit with the right nation regulation.","proof":"Verified across all 4 UK nations in automated tests."},
+    {"tabLabel":"Audit -> Law link","tone":"ok","gateLabel":"Explicit user tap only","title":"Open law link straight from offline Pub Audit","input":"Manager marks a Legal requirement No in Pub Audit and taps \"Check law in UK guidance ->\".","boundary":"Pub Audit never contacts servers offline; the website reads ?q=&nation= only when you follow the link.","output":"Pre-selects nation, fills in the question box and runs checked four-nation guidance.","proof":"Verified by Pub Audit tests & Compliance URL handler."}
   ]</script>
   <script src="../../js/eval-explorer.js" defer></script>
 
   <div class="actions">
     <a class="btn main" href="https://compliance.cellardoorhospitality.co.uk/">Find legal guidance</a>
-    <a class="btn quiet" href="../">Systems &amp; Builds</a>
     <a class="btn quiet" href="../../compliance/">Overview &amp; limits</a>
   </div>
 </main>
@@ -106,7 +103,7 @@
   <img src="../../img/wordmark-centred.svg" alt="Cellar Door Hospitality" width="290" height="49">
   <p class="sign">Built from the other side of the bar</p>
   <p class="small"><a href="../../pub-audit/">Pub Audit</a> · <a href="../../compliance/">UK law &amp; guidance</a> · <a href="../../pub-audit-checklist/">Pub audit checklist</a> · <a href="../../pub-opening-closing-checklist/">Opening and closing checklists</a> · <a href="../../tronc-calculator/">Tronc calculator</a> · <a href="../../gp-calculator/">GP calculator</a> · <a href="../../pub-profit-and-loss-template/">P&amp;L planner</a> · <a href="../../good-pub-guide/">Good Pub Guide</a> · <a href="../../guides/">Guides</a></p>
-  <p class="small">© 2026 Joe Palombella · Cellar Door Hospitality · Wales · <a href="../../pub-audit/">Pub Audit</a> · <a href="../../compliance/">UK law &amp; guidance</a> · <a href="https://joepalo.github.io/pub-ops-toolkit/">Pub Ops Toolkit</a> · <a href="../../free-tools/">Free tools</a> · <a href="../../good-pub-guide/">Good Pub Guide</a> · <a href="../../guides/">Guides</a> · <a href="../../work/">Systems &amp; Builds</a> · <a href="../../privacy/">Privacy and analytics</a></p>
+  <p class="small">© 2026 Joe Palombella · Cellar Door Hospitality · Wales · <a href="../../pub-audit/">Pub Audit</a> · <a href="../../compliance/">UK law &amp; guidance</a> · <a href="https://joepalo.github.io/pub-ops-toolkit/">Pub Ops Toolkit</a> · <a href="../../free-tools/">Free tools</a> · <a href="../../good-pub-guide/">Good Pub Guide</a> · <a href="../../guides/">Guides</a> · <a href="../../privacy/">Privacy and analytics</a> · <a href="../../#contact">Contact</a> · <a href="../../work/">Other projects</a></p>
   <p class="small">Sample data only. Nothing here uses real company or staff information.</p>
 </footer>
 <script src="../../js/analytics.js" defer></script>
