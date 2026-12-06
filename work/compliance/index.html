@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compliance case study · Cellar Door Hospitality</title>
+<meta name="description" content="How Cellar Door Compliance routes UK hospitality questions across four nations, enforces source holds, and avoids invented answers.">
+<meta property="og:title" content="Compliance case study · Cellar Door Hospitality">
+<meta property="og:description" content="How Cellar Door Compliance routes UK hospitality questions across four nations, enforces source holds, and avoids invented answers.">
+<link rel="canonical" href="https://cellardoorhospitality.co.uk/work/compliance/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cellar Door Hospitality">
+<meta property="og:url" content="https://cellardoorhospitality.co.uk/work/compliance/">
+<meta property="og:image" content="https://cellardoorhospitality.co.uk/img/og/compliance.png">
+<meta name="twitter:image" content="https://cellardoorhospitality.co.uk/img/og/compliance.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://cellardoorhospitality.co.uk/#org", "name": "Cellar Door Hospitality", "url": "https://cellardoorhospitality.co.uk/", "logo": "https://cellardoorhospitality.co.uk/img/icon-192.png", "email": "joe@cellardoorhospitality.co.uk", "founder": {"@type": "Person", "name": "Joe Palombella", "jobTitle": "Pub general manager"}, "areaServed": "GB"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cellardoorhospitality.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Compliance", "item": "https://cellardoorhospitality.co.uk/compliance/"}, {"@type": "ListItem", "position": 3, "name": "Case study", "item": "https://cellardoorhospitality.co.uk/work/compliance/"}]}]}</script>
+<meta name="theme-color" content="#1C1F24">
+<link rel="icon" href="../../img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/AlfaSlabOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/WorkSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/WorkSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="../../" aria-label="Cellar Door Hospitality, home"><img src="../../img/wordmark-on-light.svg" alt="Cellar Door Hospitality" width="290" height="49"></a>
+    <nav aria-label="Main">
+      <a href="../../pub-audit/">Pub Audit</a>
+      <a href="../../compliance/">Compliance</a>
+      <a href="../../free-tools/">Free tools</a>
+      <a href="../../guides/">Guides</a>
+      <a href="../../work/pub-audit/">Case study</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <a class="back" href="../../#work">‹ All work</a>
+  <header class="title">
+    <p class="eyebrow">Case study</p>
+    <h1>Cellar Door Compliance: source-linked UK rules without guesswork</h1>
+    <div class="meta">
+      <div><b>Role</b>Product owner, domain lead and tester</div>
+      <div><b>Stack</b>Cloudflare Worker, D1 with FTS5, official UK legislation APIs, Hatch UI</div>
+      <div><b>Status</b><a href="https://compliance.cellardoorhospitality.co.uk/">Public beta</a>, four UK nations</div>
+    </div>
+  </header>
+
+  <h2>The problem</h2>
+  <p>A pub manager asking a legal question rarely gets a clean, nation-specific answer from a search engine. Rules that apply in England often differ in Wales, Scotland or Northern Ireland — from food hygiene rating sticker display and alcohol licensing to workplace recycling and tipping law.</p>
+  <p>At the same time, an ungrounded AI chat interface is the wrong tool for compliance: if a source changes or a law hasn't commenced yet, guessing is worse than saying nothing.</p>
+
+  <h2>How it works</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Layer</th><th>What it does</th><th>Why it matters</th></tr></thead>
+    <tbody>
+      <tr><td>Nation routing</td><td>Requires England, Wales, Scotland or Northern Ireland (or runs a side-by-side comparison) before answering</td><td>Stops English rules being given to a Welsh, Scottish or Northern Irish pub</td></tr>
+      <tr><td>Emergency triage</td><td>Catches active fires, gas leaks, cellar gas alarms, severe allergic reactions and unsafe structures first</td><td>Gives immediate 999 or emergency contact steps regardless of library status</td></tr>
+      <tr><td>Checked cards &amp; provisions</td><td>Matches reviewed guidance cards and exact legislation provisions, each linked to GOV.UK, FSA, HSE, regulator or legislation.gov.uk URLs</td><td>Every answer shows the official source and when it was last checked</td></tr>
+      <tr><td>Official legislation search</td><td>Lets operators browse contents, inspect dated editions and look up local councils via GOV.UK</td><td>Separates checked guidance from live publisher wording and local council conditions</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Decisions that mattered</h2>
+  <h3>Fail closed when an official source changes</h3>
+  <p>Scheduled checks monitor official guidance pages and registered legislative provisions. If an upstream source changes, turns unavailable, or carries prospective/unapplied notices, affected material is automatically placed on hold rather than served stale. An owner-only review route verifies the exact SHA-256 fingerprint and re-fetches the live official text before releasing an updated version back into search.</p>
+
+  <h3>Keep historic and future law separate from today's duties</h3>
+  <p>Queries about legislation on an earlier date return dated publisher links rather than present-day summaries. Upcoming legislation such as Martyn's Law (Terrorism (Protection of Premises) Act 2025) states clearly when duties are expected to commence rather than presenting future obligations as already in force.</p>
+
+  <h3>Separate online Compliance from offline Pub Audit</h3>
+  <p><a href="../../pub-audit/">Pub Audit</a> stays 100% offline-first on the manager's phone with zero server dependency. Compliance handles deep four-nation legislation lookup online, with a clear boundary between the two.</p>
+
+  <h2>Testing and public beta limits</h2>
+  <p>Automated tests verify four-nation routing, emergency-first triage, historic date handling, out-of-scope refusals, council postcode routing, and fail-closed owner review locks.</p>
+  <p>Compliance is in public beta: it is still being tested with real pub questions, and paused sources stay out of answers until reviewed. It is a source-linked reference library, not legal advice.</p>
+
+  <div class="actions">
+    <a class="btn main" href="https://compliance.cellardoorhospitality.co.uk/">Open Compliance</a>
+    <a class="btn quiet" href="../../compliance/">Overview &amp; limits</a>
+  </div>
+</main>
+
+<footer>
+  <img src="../../img/wordmark-centred.svg" alt="Cellar Door Hospitality" width="290" height="49">
+  <p class="sign">Built from the other side of the bar</p>
+  <p class="small">© 2026 Joe Palombella · Cellar Door Hospitality · Wales · <a href="../../pub-audit/">Pub Audit</a> · <a href="../../compliance/">Compliance</a> · <a href="../../free-tools/">Free tools</a> · <a href="../../guides/">Guides</a> · <a href="../../privacy/">Privacy and analytics</a></p>
+</footer>
+<script src="../../js/analytics.js" defer></script>
+</body>
+</html>
