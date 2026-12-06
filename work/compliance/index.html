@@ -32,9 +32,10 @@
     <nav aria-label="Main">
       <a href="../../pub-audit/">Pub Audit</a>
       <a href="../../compliance/">Compliance</a>
+      <a href="https://joepalo.github.io/pub-ops-toolkit/">Ops Toolkit</a>
       <a href="../../free-tools/">Free tools</a>
       <a href="../../guides/">Guides</a>
-      <a href="../../work/pub-audit/">Case study</a>
+      <a href="../../work/pub-audit/" aria-current="page">Case studies</a>
       <a href="../../#about">About</a>
       <a href="../../#contact">Contact</a>
     </nav>
@@ -59,7 +60,7 @@
 
   <h2>How it works</h2>
   <div class="table-scroll"><table>
-    <thead><tr><th>Layer</th><th>What it does</th><th>Why it matters</th></tr></thead>
+    <thead><tr><th scope="col">Layer</th><th scope="col">What it does</th><th scope="col">Why it matters</th></tr></thead>
     <tbody>
       <tr><td>Nation routing</td><td>Requires England, Wales, Scotland or Northern Ireland (or runs a side-by-side comparison) before answering</td><td>Stops English rules being given to a Welsh, Scottish or Northern Irish pub</td></tr>
       <tr><td>Emergency triage</td><td>Catches active fires, gas leaks, cellar gas alarms, severe allergic reactions and unsafe structures first</td><td>Gives immediate 999 or emergency contact steps regardless of library status</td></tr>
@@ -82,8 +83,21 @@
   <p>Automated tests verify four-nation routing, emergency-first triage, historic date handling, out-of-scope refusals, council postcode routing, and fail-closed owner review locks.</p>
   <p>Compliance is in public beta: it is still being tested with real pub questions, and paused sources stay out of answers until reviewed. It is a source-linked reference library, not legal advice.</p>
 
+  <h2>Interactive Spec &amp; Guardrail Eval Explorer</h2>
+  <p>Inspect how deterministic gates, fail-closed holds, typo normalisation and scope boundaries behave before any output reaches the manager.</p>
+  <section class="eval-explorer" data-eval-explorer data-eval-source="eval-scenarios" aria-label="Compliance guardrail evaluator"></section>
+  <script type="application/json" id="eval-scenarios">[
+    {"tabLabel":"Silent source change","tone":"warn","gateLabel":"Fail-closed hold","title":"Upstream guidance hash mismatch places cards on review_required","input":"Monitored GOV.UK or FSA page SHA-256 hash changes without owner approval.","boundary":"Cron source observer compares fetched body digest against pinned bootstrap hash in Cloudflare D1.","output":"Affected guidance cards return review_required until owner verifies exact text diff and updates the hash.","proof":"Verified by source-observation.test.mjs & /api/coverage sourceHealth reporting."},
+    {"tabLabel":"999 emergency override","tone":"bad","gateLabel":"Emergency gate first","title":"Urgent life-safety triggers bypass standard retrieval","input":"\"Smell gas in the pub cellar\" or \"A staff member is bleeding heavily — do I need the accident book?\"","boundary":"Deterministic keyword/safety classifier runs before knowledge ranking or library checks.","output":"Returns immediate 999 / gas emergency steps above the fold, overriding normal Q&A flow.","proof":"Verified by gas-emergency.test.mjs & review-additions.test.mjs."},
+    {"tabLabel":"Sign-off refusal","tone":"warn","gateLabel":"Scope & PII boundary","title":"Refuses to sign off legal compliance or process personal data","input":"\"Can you confirm our venue passes its EHO inspection?\" or message containing personal phone numbers.","boundary":"Deterministic scope classifier + non-advisory boundary check.","output":"Explicitly explains it cannot act as legal sign-off or store private venue/customer records.","proof":"Verified by knowledge.test.mjs & venue-data-and-pay.test.mjs."},
+    {"tabLabel":"Typo + nation follow-up","tone":"ok","gateLabel":"Deterministic typo + citation split","title":"\"Fridge and frezeer temps\" followed by \"What about England?\"","input":"Wales session with misspelled \"frezeer\", followed by cross-nation follow-up for England.","boundary":"Explicit TYPO_MAP + conversation state preservation + statutory extent caveat when multi-nation Act is cited.","output":"Separates 5°C/–18°C recommended best practice from the 8°C legal limit (Schedule 4, para 2, SI 2013/2996).","proof":"Verified across all 4 UK nations in review-additions.test.mjs."},
+    {"tabLabel":"Audit -> Compliance link","tone":"ok","gateLabel":"Explicit user action only","title":"Deep-linked legal check from offline Pub Audit","input":"Manager marks a Legal requirement No in Pub Audit and taps \"Check law in Compliance ->\".","boundary":"Pub Audit never contacts servers offline; Compliance parses ?q=&nation= client-side on arrival.","output":"Pre-selects nation, populates question box and runs checked four-nation guidance directly.","proof":"Verified by Pub Audit scoring.test.mjs & Compliance URL deep-link handler."}
+  ]</script>
+  <script src="../../js/eval-explorer.js" defer></script>
+
   <div class="actions">
     <a class="btn main" href="https://compliance.cellardoorhospitality.co.uk/">Open Compliance</a>
+    <a class="btn quiet" href="../managers-desk/">Manager's Desk case study</a>
     <a class="btn quiet" href="../../compliance/">Overview &amp; limits</a>
   </div>
 </main>
@@ -91,7 +105,7 @@
 <footer>
   <img src="../../img/wordmark-centred.svg" alt="Cellar Door Hospitality" width="290" height="49">
   <p class="sign">Built from the other side of the bar</p>
-  <p class="small">© 2026 Joe Palombella · Cellar Door Hospitality · Wales · <a href="../../pub-audit/">Pub Audit</a> · <a href="../../compliance/">Compliance</a> · <a href="../../free-tools/">Free tools</a> · <a href="../../guides/">Guides</a> · <a href="../../privacy/">Privacy and analytics</a></p>
+  <p class="small">© 2026 Joe Palombella · Cellar Door Hospitality · Wales · <a href="../../pub-audit/">Pub Audit</a> · <a href="../../compliance/">Compliance</a> · <a href="https://joepalo.github.io/pub-ops-toolkit/">Ops Toolkit</a> · <a href="../../free-tools/">Free tools</a> · <a href="../../guides/">Guides</a> · <a href="../../work/pub-audit/">Case studies</a> · <a href="../../privacy/">Privacy and analytics</a></p>
 </footer>
 <script src="../../js/analytics.js" defer></script>
 </body>

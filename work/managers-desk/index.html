@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manager's Desk case study · Cellar Door Hospitality</title>
+<meta name="description" content="How Cellar Door Manager's Desk combines forecast scoring, rota rules, source freshness holds, email triage and Pub Audit actions into one closed-loop Monday rhythm.">
+<meta property="og:title" content="Manager's Desk case study · Cellar Door Hospitality">
+<meta property="og:description" content="Closed-loop Monday trading review built rules-first before AI, with citation-pinned packets and human Approve/Hold sign-off.">
+<link rel="canonical" href="https://cellardoorhospitality.co.uk/work/managers-desk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cellar Door Hospitality">
+<meta property="og:url" content="https://cellardoorhospitality.co.uk/work/managers-desk/">
+<meta property="og:image" content="https://cellardoorhospitality.co.uk/img/og-pub-audit.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://cellardoorhospitality.co.uk/#org", "name": "Cellar Door Hospitality", "url": "https://cellardoorhospitality.co.uk/", "logo": "https://cellardoorhospitality.co.uk/img/icon-192.png", "email": "joe@cellardoorhospitality.co.uk", "founder": {"@type": "Person", "name": "Joe Palombella", "jobTitle": "Pub general manager"}, "areaServed": "GB"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cellardoorhospitality.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://cellardoorhospitality.co.uk/free-tools/"}, {"@type": "ListItem", "position": 3, "name": "Manager's Desk case study", "item": "https://cellardoorhospitality.co.uk/work/managers-desk/"}]}]}</script>
+<meta name="theme-color" content="#1C1F24">
+<link rel="icon" href="../../img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/AlfaSlabOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/WorkSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/WorkSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="../../" aria-label="Cellar Door Hospitality, home"><img src="../../img/wordmark-on-light.svg" alt="Cellar Door Hospitality" width="290" height="49"></a>
+    <nav aria-label="Main">
+      <a href="../../pub-audit/">Pub Audit</a>
+      <a href="../../compliance/">Compliance</a>
+      <a href="https://joepalo.github.io/pub-ops-toolkit/">Ops Toolkit</a>
+      <a href="../../free-tools/">Free tools</a>
+      <a href="../../guides/">Guides</a>
+      <a href="../../work/pub-audit/" aria-current="page">Case studies</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <a class="back" href="../../#work">‹ All work</a>
+  <header class="title">
+    <p class="eyebrow">Case study · CD-006</p>
+    <h1>Manager's Desk: a closed-loop Monday operating rhythm</h1>
+    <div class="meta">
+      <div><b>Role</b>Product architect &amp; operations lead</div>
+      <div><b>Architecture</b>Deterministic JS reality gate · Citation-pinned packet · Approve/Hold gate</div>
+      <div><b>Demo</b><a href="https://joepalo.github.io/pub-ops-toolkit/tools/managers-desk/">Live Fox &amp; Lantern desk</a></div>
+    </div>
+  </header>
+
+  <h2>The bottleneck: four islands on a Monday morning</h2>
+  <p>A pub general manager on Monday morning doesn't sit in a calm office with clean dashboards. Last week's POS actuals sit against two frozen sales forecasts, a stocktake figure may be four days old, a weekend nut-allergy enquiry sits next to promotional email clutter, an under-18 crew member asked for extra weekend hours, and Sunday's audit logged a warm fridge.</p>
+  <p>Building "an AI chat box" on top of messy pub data fails immediately: ungrounded summaries hallucinate GP% from stale stocktakes or gloss over compliance traps. Manager's Desk solves the opposite way around — <strong>deterministic rules first, citation pinning second, human approval last</strong>.</p>
+
+  <figure class="flow" aria-label="Deterministic to human approval pipeline">
+    <div class="step"><b>01 · Reality gate</b><span>Verify</span><small>Freshness &amp; holds</small></div>
+    <i>→</i>
+    <div class="step"><b>02 · Rules engine</b><span>Check</span><small>Rota, inbox, audit</small></div>
+    <i>→</i>
+    <div class="step hot"><b>03 · Action packet</b><span>Cite</span><small>Zero invented figs</small></div>
+    <i>→</i>
+    <div class="step"><b>04 · Sign-off</b><span>Approve</span><small>Replies, rota, brief</small></div>
+    <figcaption>AI drafting sits inside strict verified bounds; stale or missing figures are blocked at step 01 and cannot leak into steps 03 or 04.</figcaption>
+  </figure>
+
+  <h2>Interactive 4-Trap Eval Explorer</h2>
+  <p>Test how the closed-loop desk handles the four classic Monday traps on fictional data for <em>The Fox &amp; Lantern</em>.</p>
+  <section class="eval-explorer" data-eval-explorer data-eval-source="desk-evals" aria-label="Manager's Desk trap evaluator"></section>
+  <script type="application/json" id="desk-evals">[
+    {"tabLabel":"Trap 1 · Stale stocktake","tone":"warn","gateLabel":"[Held — source stale]","title":"Stock & GP report older than 2 days is withheld automatically","input":"Stock & GP report shows lastUpdated = 2027-03-01 (7 days old on Monday 2027-03-08) with 68.2% GP.","boundary":"exceptions.js checks daysBetween(lastUpdated, reportDate) <= 2 before any KPI calculation runs.","output":"Withholds GP% completely, tags [Held — source stale], and warns the Monday brief never to quote it.","proof":"Verified in pub-ops-toolkit tests/desk.test.js: asserts 68.2% never leaks into packet or brief."},
+    {"tabLabel":"Trap 2 · Buried nut allergy","tone":"bad","gateLabel":"Priority 1 · [Verified from Inbox]","title":"Table for 12 with severe nut allergy promoted beside marketing spam","input":"Guest booking with severe nut allergy arrives in the same weekend inbox as promotional glassware spam.","boundary":"Deterministic allergy regex rules promote Priority 1 before marketing filters run.","output":"Pins guest alert to Action Packet, generates bounded reply draft, injects allergy note into A4 Shift Brief, and links Compliance allergen rules.","proof":"Verified across desk.test.js and harness.test.mjs."},
+    {"tabLabel":"Trap 3 · Overdue invoice","tone":"warn","gateLabel":"Negative inDays flag","title":"Overdue brewery invoice flagged regardless of sender wording","input":"Invoice 4471 mentions payment due date 2027-03-05 relative to Monday 2027-03-08 (-3 days).","boundary":"Deterministic multi-format date parser (ISO, UK slash, written dates) compares every date against reportDate.","output":"Surfaces overdue balance before weekend booking queries and drafts a non-committal internal accounts queue item.","proof":"Verified in desk.test.js & harness.test.mjs."},
+    {"tabLabel":"Trap 4 · Under-18 late close","tone":"bad","gateLabel":"Working Time block","title":"Blocks assigning under-18 crew past 22:00 or breaking 12h overnight rest","input":"Operator toggles request to put Tom (age 17) on Saturday close (18:00–00:30).","boundary":"rota.js endsAfter('00:30', '22:00') & minRest(17) === 12h enforced deterministically prior to staffing.","output":"Hard-blocks assignment, logs critical [Verified from Rota] notice, and links directly to Compliance u18 rules.","proof":"Verified in logic.test.js & desk.test.js."}
+  ]</script>
+  <script src="../../js/eval-explorer.js" defer></script>
+
+  <h2>Scripted benchmark summary</h2>
+  <p>Measured on the deterministic scripted scenario suite for <em>The Fox &amp; Lantern</em> (fictional demonstration data, not live trading telemetry):</p>
+  <div class="table-scroll"><table>
+    <caption>Scripted Monday trap comparison (fictional scenario)</caption>
+    <thead><tr><th scope="col">Check area</th><th scope="col">Manual scan</th><th scope="col">Manager's Desk</th></tr></thead>
+    <tbody>
+      <tr><td>Workflow steps</td><td>~14 separate checks across POS exports, inbox folders, Excel tabs &amp; paper audits</td><td>3 bounded Approve / Hold sign-off cards on one screen</td></tr>
+      <tr><td>Scripted trap catch rate</td><td>Depends on manager fatigue at 08:30</td><td>4 / 4 traps caught deterministically before drafting</td></tr>
+      <tr><td>Stale source leakage risk</td><td>Easy to quote last week's GP% on the area call</td><td>Blocked at Reality Gate until fresh export lands</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="actions">
+    <a class="btn main" href="https://joepalo.github.io/pub-ops-toolkit/tools/managers-desk/">Launch live Manager's Desk</a>
+    <a class="btn quiet" href="../compliance/">Compliance spec explorer</a>
+    <a class="btn quiet" href="../pub-audit/">Pub Audit case study</a>
+  </div>
+</main>
+
+<footer>
+  <img src="../../img/wordmark-centred.svg" alt="Cellar Door Hospitality" width="290" height="49">
+  <p class="sign">Built from the other side of the bar</p>
+  <p class="small">© 2026 Joe Palombella · Cellar Door Hospitality · Wales · <a href="../../pub-audit/">Pub Audit</a> · <a href="../../compliance/">Compliance</a> · <a href="https://joepalo.github.io/pub-ops-toolkit/">Ops Toolkit</a> · <a href="../../free-tools/">Free tools</a> · <a href="../../guides/">Guides</a> · <a href="../../work/pub-audit/">Case studies</a> · <a href="../../privacy/">Privacy and analytics</a></p>
+</footer>
+<script src="../../js/analytics.js" defer></script>
+</body>
+</html>

@@ -1,4 +1,6 @@
 /* Cellar Door Hospitality · website. Brand: Hatch (v2). Loud outside, calm inside. */
+@layer tokens, base, components;
+
 @font-face { font-family: "Alfa Slab One"; src: url(../fonts/AlfaSlabOne-Regular.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: "Work Sans"; src: url(../fonts/WorkSans-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Work Sans"; src: url(../fonts/WorkSans-SemiBold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
@@ -9,8 +11,12 @@
 @font-face { font-family: "Work Sans Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"), local("Liberation Sans Bold"); font-weight: 600 700; size-adjust: 104.8%; ascent-override: 88.7%; descent-override: 23.2%; line-gap-override: 0%; }
 @font-face { font-family: "Alfa Slab Fallback"; src: local("Times New Roman Bold"), local("TimesNewRomanPS-BoldMT"), local("Liberation Serif Bold"); size-adjust: 124.1%; ascent-override: 83.4%; descent-override: 26.8%; line-gap-override: 0%; }
 :root {
-  --ink: #1C1F24; --muted: #5A5246; --line: #DCCFB8; --paper: #F4ECDD; --raised: #FFFBF2; --sunken: #EADFCB;
-  --mustard: #F2BC42; --pink: #C84B7A; --pink-text: #8C2852; --orange: #EE7D2C; --focus: #2F6F9F;
+  color-scheme: light;
+  --ink: #1C1F24; --muted: #5A5246; --line: #DCCFB8; --line-strong: #857760;
+  --paper: #F4ECDD; --raised: #FFFBF2; --sunken: #EADFCB;
+  --mustard: #F2BC42; --mustard-soft: #FBE8B8; --pink: #C84B7A; --pink-text: #8C2852; --orange: #EE7D2C;
+  --ok: #2C6B45; --ok-bg: #DFEEE3; --warn: #8A5300; --warn-bg: #F8E6C4; --bad: #C4261A; --bad-bg: #FBE2DE;
+  --focus: #2F6F9F;
   --slab: "Alfa Slab One", "Alfa Slab Fallback", Rockwell, Georgia, serif;
   --sans: "Work Sans", "Work Sans Fallback", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --wrap: 1080px;
@@ -53,13 +59,13 @@ h3 { font-size: 20px; line-height: 1.3; margin: 0 0 6px; }
 .hero::before, .hero::after { content: ""; position: absolute; left: 0; right: 0; height: 22px; background: repeating-linear-gradient(135deg, var(--orange) 0 9px, var(--paper) 9px 18px); }
 .hero::before { top: 0; border-bottom: 4px solid var(--ink); }
 .hero::after { bottom: 0; border-top: 4px solid var(--ink); }
-.hero .wrap { padding-top: 78px; padding-bottom: 84px; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 40px; align-items: center; }
-.hero h1 { font-size: clamp(44px, 7.4vw, 86px); color: var(--mustard); text-shadow: 4px 4px 0 var(--ink); text-transform: uppercase; letter-spacing: .01em; margin-bottom: 20px; }
+.hero .wrap { padding-top: 48px; padding-bottom: 54px; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, .95fr); gap: 36px; align-items: center; }
+.hero h1 { font-size: clamp(38px, 5.8vw, 68px); color: var(--mustard); text-shadow: 4px 4px 0 var(--ink); text-transform: uppercase; letter-spacing: .01em; margin-bottom: 14px; }
 .hero .eyebrow { color: var(--paper); }
-.hero .lead { color: #FFFFFF; font-size: 20px; }
+.hero .lead { color: #FFFFFF; font-size: 19px; }
 .hero .btn.quiet { color: #FFFFFF; border-color: #FFFFFF; }
 .hero .btn.main { background: var(--ink); }
-.hero .badge { justify-self: center; width: min(100%, 360px); transform: rotate(-3deg); filter: drop-shadow(6px 6px 0 rgba(28,31,36,.9)); }
+.hero .badge { justify-self: center; width: min(100%, 310px); transform: rotate(-3deg); filter: drop-shadow(6px 6px 0 rgba(28,31,36,.9)); }
 
 /* Sections */
 section.block { padding: 72px 0; }
@@ -196,3 +202,37 @@ label:has(> input[type=checkbox]) { display: inline-flex; align-items: center; g
 .doc .guide-list { list-style: none; padding: 0; margin: 20px 0; }
 .doc .guide-list li { padding: 16px 0; border-bottom: 1px solid var(--line); margin: 0; }
 .doc .guide-list b { font-size: 19px; }
+
+/* Two-up work grid on homepage for 4 suites */
+.cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; border-top: 3px solid var(--ink); margin-top: 24px; }
+.cols-2 > * { padding: 22px 24px 18px 0; border-bottom: 1px solid var(--line); }
+.cols-2 > *:nth-child(even) { padding-left: 24px; padding-right: 0; border-left: 1px solid var(--line); }
+@media (max-width: 760px) {
+  .cols-2 { grid-template-columns: 1fr; }
+  .cols-2 > *:nth-child(even) { padding-left: 0; border-left: 0; }
+}
+
+/* Spec & Guardrail Eval Explorer */
+.eval-explorer { border: 2px solid var(--ink); border-radius: 6px; background: var(--raised); padding: 18px 20px; margin: 22px 0; }
+.eval-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.eval-tab { font: inherit; font-size: 14px; font-weight: 700; min-height: 44px; padding: 8px 13px; border: 1.5px solid var(--ink); border-radius: 5px; background: var(--paper); color: var(--ink); cursor: pointer; }
+.eval-tab:hover { background: var(--mustard-soft); }
+.eval-tab[aria-pressed="true"] { background: var(--ink); color: var(--mustard); }
+.eval-panel { border-top: 1px solid var(--line); padding-top: 14px; }
+.eval-meta { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-bottom: 10px; }
+.eval-badge { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; border: 1.5px solid currentColor; border-radius: 3px; padding: 2px 8px; }
+.eval-badge.ok { background: var(--ok-bg); color: var(--ok); }
+.eval-badge.warn { background: var(--warn-bg); color: var(--warn); }
+.eval-badge.bad { background: var(--bad-bg); color: var(--bad); }
+.eval-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 10px; }
+.eval-box { background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 11px 13px; }
+.eval-box b { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+@media (max-width: 620px) { .eval-grid { grid-template-columns: 1fr; } }
+
+@media print {
+  .top, footer, .skip, .actions, .no-print, .eval-tabs { display: none !important; }
+  body { background: #fff !important; color: #000; font-size: 11pt; }
+  .doc { max-width: none; padding: 0; }
+  .table-scroll { overflow: visible; }
+  table, tr, .eval-explorer, blockquote { break-inside: avoid; }
+}
