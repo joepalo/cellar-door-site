@@ -305,8 +305,9 @@ label:has(> input[type=checkbox]) { display: inline-flex; align-items: center; g
 .build-card[hidden] { display: none; }
 .build-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 14px; margin-bottom: 10px; }
 .build-head h2, .build-head h3 { margin: 0; font-size: 22px; }
-.build-proof-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 12px 0; }
-.build-box { background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 10px 12px; font-size: 14.5px; }
+.build-cat { font-size: 13px; font-weight: 600; color: var(--muted); }
+.build-proof-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 20px; margin: 12px 0; border-top: 1px solid var(--line); padding-top: 12px; }
+.build-box { font-size: 14.5px; }
 .build-box b { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--pink-text); margin-bottom: 3px; }
 .build-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: 14px; font-weight: 600; }
 @media (max-width: 640px) { .build-proof-grid { grid-template-columns: 1fr; } }

@@ -15,7 +15,7 @@
       pill.setAttribute('aria-pressed', pill.getAttribute('data-filter') === cat ? 'true' : 'false');
     });
     if (countEl) {
-      countEl.textContent = 'Showing ' + shown + ' of ' + cards.length + ' verified builds';
+      countEl.textContent = 'Showing ' + shown + ' of ' + cards.length + ' builds';
     }
   }
 
