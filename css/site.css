@@ -90,9 +90,10 @@ li .status, h3 .status { margin: 0 0 0 6px; vertical-align: middle; transform: n
 .block.dark h2 { color: var(--mustard); }
 .block.dark a { color: var(--mustard); }
 .block.dark .muted { color: #D7CBB8; }
-.dark-feature { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 36px; align-items: center; }
-.pub-print-frame { border: 2px solid var(--mustard); padding: 0; background: #16191D; box-shadow: 6px 6px 0 var(--orange); }
-.pub-print-frame img { width: 100%; height: auto; display: block; }
+.dark-feature { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr); gap: 36px; align-items: center; }
+.pub-print-frame { margin: 0; }
+.pub-print-frame img { width: 100%; height: auto; display: block; border: 2px solid var(--mustard); box-shadow: 6px 6px 0 var(--orange); }
+.pub-print-frame figcaption { margin-top: 10px; font-size: 13.5px; color: #D7CBB8; }
 
 /* Feature: Pub Audit */
 .feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
