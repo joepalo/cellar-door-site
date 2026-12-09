@@ -215,6 +215,13 @@ footer .small { font-size: 13px; color: var(--muted); margin: 4px 0; }
 body { background: var(--paper) url(../img/paper-grain.jpg) repeat; background-size: 640px 640px; }
 /* QA fixes, 30 Nov 2026 */
 .top nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
+@media (max-width: 680px) {
+  .top .wrap { padding-top: 8px; padding-bottom: 2px; gap: 6px 12px; min-height: 0; }
+  .top .mark img { height: 34px; }
+  .top nav { flex-basis: 100%; flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; gap: 16px; border-top: 1px solid var(--line); padding-right: 24px; -webkit-mask-image: linear-gradient(to right, #000 88%, transparent); mask-image: linear-gradient(to right, #000 88%, transparent); }
+  .top nav::-webkit-scrollbar { display: none; }
+  .top nav a { white-space: nowrap; flex-shrink: 0; font-size: 14.5px; }
+}
 .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
 .table-scroll table { margin: 0; }
 @media (max-width: 420px) { .doc table { font-size: 13px; } .doc th, .doc td { padding-left: 4px; padding-right: 4px; } }
