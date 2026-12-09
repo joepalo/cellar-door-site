@@ -30,12 +30,12 @@
   <div class="wrap">
     <a class="mark" href="../" aria-label="Cellar Door Hospitality, home"><img src="../img/wordmark-on-light.svg" alt="Cellar Door Hospitality" width="290" height="49"></a>
     <nav aria-label="Main">
+      <a href="../pub-rota-planner/">Workforce Planner</a>
       <a href="../pub-audit/">Pub Audit</a>
       <a href="../compliance/">UK law &amp; guidance</a>
       <a href="../free-tools/">Free tools</a>
-      <a href="../good-pub-guide/">Good Pub Guide</a>
       <a href="../guides/">Guides</a>
-      <a href="../#about">About</a>
+      <a href="../work/" aria-current="page">Projects</a>
     </nav>
   </div>
 </header>
@@ -60,34 +60,19 @@
   <p class="small muted" id="buildsCount" aria-live="polite">Showing 9 of 9 builds</p>
 
   <div class="builds-grid">
-    <article class="build-card" data-cat="hospitality">
+    <article class="build-card featured-build" data-cat="hospitality">
       <div class="build-head">
-        <h2>1. Pub Audit, P&amp;L Planner &amp; Rota Checker</h2>
-        <span class="build-cat">Offline web &amp; Android app</span>
+        <h2>1. Workforce Planner</h2>
+        <span class="build-cat">Featured · Browser &amp; desktop WFM</span>
       </div>
+      <figure class="build-shot">
+        <img src="../img/screens/workforce-planner.webp" alt="Workforce Planner sample rota showing 24% target, paid hours and service demand" width="960" height="688" loading="lazy">
+      </figure>
       <div class="build-proof-grid">
-        <div class="build-box"><b>The headache</b>Paper walk-rounds stall in dead-signal cellars, and spreadsheet rotas miss rest breaks or April 2027 £13.21 wage rises until payroll week.</div>
-        <div class="build-box"><b>What I built</b>An offline phone app with 181 checks across 24 sections, photo action plans, a first-year P&amp;L planner, GP &amp; Tronc calculators, and a working-time rota checker — with no account needed.</div>
-        <div class="build-box"><b>What went wrong first</b>Simple averages let a pub score 90% even with a blocked fire exit; Welsh smoke-free rules and small-venue recycling dates also needed correcting after review.</div>
-        <div class="build-box"><b>How it was checked</b>58 automated tests covering scoring, P&amp;L tax, tronc and rota rules, plus verified offline mode, PDF output, backup/restore, an Android app bundle build and 320px/390px mobile screen checks.</div>
-      </div>
-      <div class="build-links">
-        <a href="pub-audit/">How Pub Audit was built</a>
-        <a href="https://audit.cellardoorhospitality.co.uk/">Start an audit</a>
-        <a href="https://audit.cellardoorhospitality.co.uk/#/tools/rota">Open Rota Checker</a>
-      </div>
-    </article>
-
-    <article class="build-card" data-cat="hospitality">
-      <div class="build-head">
-        <h2>2. Workforce Planner</h2>
-        <span class="build-cat">Browser &amp; desktop WFM</span>
-      </div>
-      <div class="build-proof-grid">
-        <div class="build-box"><b>The headache</b>Spreadsheet rotas hide whether a tighter wage target starves peak service, and take hours to rebuild when trade or staff availability shifts.</div>
-        <div class="build-box"><b>What I built</b>A weekly rota and demand planner with drag-and-drop shifts, whole-day wet/dry/other forecasts, minimum cover tracking, hours export, team exports and a 1-minute guided demo.</div>
-        <div class="build-box"><b>What went wrong first</b>Early builds threw ten tabs and jargon like "protected gap" at first-time visitors and silently ignored clicks on locked published weeks.</div>
-        <div class="build-box"><b>How it was checked</b>44 automated logic tests plus 5 full Chrome checks covering drag-and-drop, mobile layout (390px), published-week locks and the guided demo.</div>
+        <div class="build-box"><b>Problem</b>Spreadsheet rotas hide whether a tighter wage target starves peak service, and take hours to rebuild when trade or staff availability shifts.</div>
+        <div class="build-box"><b>What AI &amp; Joe built</b>A weekly rota and demand planner with drag-and-drop shifts, whole-day wet/dry/other forecasts, minimum cover tracking, hours export, team exports and a 1-minute guided demo.</div>
+        <div class="build-box"><b>What Joe caught</b>Early builds threw ten tabs and jargon like "protected gap" at first-time visitors, ignored locked-week clicks, and swallowed storage quota errors without warning.</div>
+        <div class="build-box"><b>How it was checked</b>45 automated logic tests plus 5 full Chrome checks covering two-origin backup/restore migration, quota warnings, mobile layout (390px) and the guided demo.</div>
       </div>
       <div class="build-links">
         <a href="workforce-planner/">How Workforce Planner was built</a>
@@ -96,16 +81,37 @@
       </div>
     </article>
 
-    <article class="build-card" data-cat="regulated hospitality">
+    <article class="build-card featured-build" data-cat="hospitality">
+      <div class="build-head">
+        <h2>2. Pub Audit, P&amp;L Planner &amp; Rota Checker</h2>
+        <span class="build-cat">Featured · Offline web &amp; Android app</span>
+      </div>
+      <figure class="build-shot">
+        <img src="../img/screens/audit-kitchen.webp" alt="Pub Audit offline kitchen walk-round and critical action checks" width="1280" height="720" loading="lazy">
+      </figure>
+      <div class="build-proof-grid">
+        <div class="build-box"><b>Problem</b>Paper walk-rounds stall in dead-signal cellars, and spreadsheet rotas miss rest breaks or April 2027 £13.21 wage rises until payroll week.</div>
+        <div class="build-box"><b>What AI &amp; Joe built</b>An offline phone app with 181 checks across 24 sections, photo action plans, a first-year P&amp;L planner, GP &amp; Tronc calculators, and a working-time rota checker — with no account needed.</div>
+        <div class="build-box"><b>What Joe caught</b>Simple averages let a pub score 90% even with a blocked fire exit; Welsh smoke-free rules and small-venue recycling dates also needed correcting after review.</div>
+        <div class="build-box"><b>How it was checked</b>58 automated tests covering scoring, P&amp;L tax, tronc and rota rules, plus verified offline mode, PDF output, backup/restore, an Android app bundle build and mobile screen checks.</div>
+      </div>
+      <div class="build-links">
+        <a href="pub-audit/">How Pub Audit was built</a>
+        <a href="https://audit.cellardoorhospitality.co.uk/">Start an audit</a>
+        <a href="https://audit.cellardoorhospitality.co.uk/#/tools/rota">Open Rota Checker</a>
+      </div>
+    </article>
+
+    <article class="build-card featured-build" data-cat="regulated hospitality">
       <div class="build-head">
         <h2>3. UK Hospitality Law &amp; Guidance (Cellar Door Compliance)</h2>
         <span class="status demo">Public beta (4 nations)</span>
       </div>
       <div class="build-proof-grid">
-        <div class="build-box"><b>The headache</b>Ask a search engine a pub legal question and you easily get English rules when your venue is in Wales, Scotland or Northern Ireland — or an AI guess when laws change.</div>
-        <div class="build-box"><b>What I built</b>A four-nation reference search backed by GOV.UK, FSA, HSE and legislation.gov.uk, plus immediate 999 guidance when someone searches an emergency like a gas smell.</div>
-        <div class="build-box"><b>What went wrong first</b>Early cold-storage wording pulled England's 2013 regulations into Wales and Northern Ireland answers until split into each nation's own 2006 rules.</div>
-        <div class="build-box"><b>How it was checked</b>681 passing automated checks across all four nations, plus 358 monitored official source links that pause automatically if a page changes.</div>
+        <div class="build-box"><b>Problem</b>Ask a search engine a pub legal question and you easily get English rules when your venue is in Wales, Scotland or Northern Ireland — or an AI guess when laws change.</div>
+        <div class="build-box"><b>What AI &amp; Joe built</b>A four-nation reference search backed by GOV.UK, FSA, HSE and legislation.gov.uk, plus immediate 999 guidance when someone searches an emergency like a gas smell.</div>
+        <div class="build-box"><b>What Joe caught</b>Early cold-storage wording pulled England's 2013 regulations into Wales and Northern Ireland answers until split into each nation's own 2006 rules.</div>
+        <div class="build-box"><b>How it was checked</b>682 passing automated checks across all four nations, plus 358 monitored official source links that pause automatically if a page changes.</div>
       </div>
       <div class="build-links">
         <a href="compliance/">How it works &amp; safety checks</a>
@@ -119,9 +125,9 @@
         <span class="build-cat">Till printer scripts</span>
       </div>
       <div class="build-proof-grid">
-        <div class="build-box"><b>The headache</b>Printing kitchen slips, check lists or summaries from normal web pages wraps lines mid-word and turns pound signs into gibberish on 80mm receipt rolls.</div>
-        <div class="build-box"><b>What I built</b>Exact 80mm receipt formatting talking directly in printer commands (ESC/POS) with proper CP858 £-sign encoding and clean right-aligned prices.</div>
-        <div class="build-box"><b>What went wrong first</b>Standard UTF-8 £ characters printed random symbols on the roll, and longer dish names pushed price columns onto the next line.</div>
+        <div class="build-box"><b>Problem</b>Printing kitchen slips, check lists or summaries from normal web pages wraps lines mid-word and turns pound signs into gibberish on 80mm receipt rolls.</div>
+        <div class="build-box"><b>What AI &amp; Joe built</b>Exact 80mm receipt formatting talking directly in printer commands (ESC/POS) with proper CP858 £-sign encoding and clean right-aligned prices.</div>
+        <div class="build-box"><b>What Joe caught</b>Standard UTF-8 £ characters printed random symbols on the roll, and longer dish names pushed price columns onto the next line.</div>
         <div class="build-box"><b>How it was checked</b>594 automated checks verifying exact line widths, £-sign bytes and cut/feed commands.</div>
       </div>
     </article>
@@ -132,9 +138,9 @@
         <span class="build-cat">Bluetooth label scripts</span>
       </div>
       <div class="build-proof-grid">
-        <div class="build-box"><b>The headache</b>Locked-down phone apps force you to type prep labels, allergen stickers and shelf tags one by one instead of printing tidy batches from a script.</div>
-        <div class="build-box"><b>What I built</b>A direct Bluetooth printer driver sending clean 384×1414 px black-and-white label images straight to the pocket thermal head with reliable tear offsets.</div>
-        <div class="build-box"><b>What went wrong first</b>Sending Bluetooth packets too fast dropped the bottom half of labels and warped bar widths until pacing and 1-bit image thresholds were dialled in.</div>
+        <div class="build-box"><b>Problem</b>Locked-down phone apps force you to type prep labels, allergen stickers and shelf tags one by one instead of printing tidy batches from a script.</div>
+        <div class="build-box"><b>What AI &amp; Joe built</b>A direct Bluetooth printer driver sending clean 384×1414 px black-and-white label images straight to the pocket thermal head with reliable tear offsets.</div>
+        <div class="build-box"><b>What Joe caught</b>Sending Bluetooth packets too fast dropped the bottom half of labels and warped bar widths until pacing and 1-bit image thresholds were dialled in.</div>
         <div class="build-box"><b>How it was checked</b>50 automated tests checking label pixel widths, margins, header framing and cut positions.</div>
       </div>
     </article>
@@ -145,9 +151,9 @@
         <span class="build-cat">Hardware desk console</span>
       </div>
       <div class="build-proof-grid">
-        <div class="build-box"><b>The headache</b>Jumping between terminal windows, menus and keyboard shortcuts breaks flow when you are testing code or running repeated checks.</div>
-        <div class="build-box"><b>What I built</b>A custom dial-and-button profile on the Loupedeck CT console giving one-touch physical controls across 32 everyday actions.</div>
-        <div class="build-box"><b>What went wrong first</b>Switching folders or windows left old button labels lit up on the hardware screen until every page change forced a clean refresh.</div>
+        <div class="build-box"><b>Problem</b>Jumping between terminal windows, menus and keyboard shortcuts breaks flow when you are testing code or running repeated checks.</div>
+        <div class="build-box"><b>What AI &amp; Joe built</b>A custom dial-and-button profile on the Loupedeck CT console giving one-touch physical controls across 32 everyday actions.</div>
+        <div class="build-box"><b>What Joe caught</b>Switching folders or windows left old button labels lit up on the hardware screen until every page change forced a clean refresh.</div>
         <div class="build-box"><b>How it was checked</b>All 32 hardware button/dial actions mapped cleanly and covered by 8 automated state checks.</div>
       </div>
     </article>
@@ -158,9 +164,9 @@
         <span class="build-cat">Workshop &amp; venue hardware</span>
       </div>
       <div class="build-proof-grid">
-        <div class="build-box"><b>The headache</b>Shop-bought pen holders wobble with thick paint markers, and generic bar trays never quite fit awkward back-bar shelves.</div>
-        <div class="build-box"><b>What I built</b>Custom OpenSCAD/STL holders sized around Edding 780 &amp; 751 pens, A4 black-card plotter pub signage, tiered cutlery tubs and dovetail extraction grilles.</div>
-        <div class="build-box"><b>What went wrong first</b>Early marker collars slipped on plunge strokes, and single-line sign artwork double-traced letters until pen width and clearance tolerances were adjusted.</div>
+        <div class="build-box"><b>Problem</b>Shop-bought pen holders wobble with thick paint markers, and generic bar trays never quite fit awkward back-bar shelves.</div>
+        <div class="build-box"><b>What AI &amp; Joe built</b>Custom OpenSCAD/STL holders sized around Edding 780 &amp; 751 pens, A4 black-card plotter pub signage, tiered cutlery tubs and dovetail extraction grilles.</div>
+        <div class="build-box"><b>What Joe caught</b>Early marker collars slipped on plunge strokes, and single-line sign artwork double-traced letters until pen width and clearance tolerances were adjusted.</div>
         <div class="build-box"><b>How it was checked</b>Physical test plots on A4 black pub card and fitted parts measured with digital calipers.</div>
       </div>
     </article>
@@ -171,9 +177,9 @@
         <span class="build-cat">Local image archive</span>
       </div>
       <div class="build-proof-grid">
-        <div class="build-box"><b>The headache</b>Moving thousands of local AI images and model folders quickly leaves broken links, missing prompt notes and orphaned files you can no longer trace.</div>
-        <div class="build-box"><b>What I built</b>An indexing and restore script matching every job, prompt queue and model reference back to the actual image files on disk.</div>
-        <div class="build-box"><b>What went wrong first</b>Copied folders broke database paths between drives, risking silent file loss unless verified checksum-by-checksum during restore.</div>
+        <div class="build-box"><b>Problem</b>Moving thousands of local AI images and model folders quickly leaves broken links, missing prompt notes and orphaned files you can no longer trace.</div>
+        <div class="build-box"><b>What AI &amp; Joe built</b>An indexing and restore script matching every job, prompt queue and model reference back to the actual image files on disk.</div>
+        <div class="build-box"><b>What Joe caught</b>Copied folders broke database paths between drives, risking silent file loss unless verified checksum-by-checksum during restore.</div>
         <div class="build-box"><b>How it was checked</b>Indexed 677 jobs, 3,004 images, 301 queues and 85 models cleanly, and verified a full 2,563-file recovery restore.</div>
       </div>
     </article>
@@ -184,9 +190,9 @@
         <span class="build-cat">Real-data test + kill switch</span>
       </div>
       <div class="build-proof-grid">
-        <div class="build-box"><b>The headache</b>Huge photo libraries stall halfway through batch copies, while new AI sales forecasts tempt you to rip out simpler spreadsheets that are actually more accurate.</div>
-        <div class="build-box"><b>What I built</b>A reliable photo copier that never duplicates files on retry, plus a blind test pitting a new sales forecast prototype against the simpler existing baseline.</div>
-        <div class="build-box"><b>What went wrong first</b>When checked blind across 1,027 quiet winter rota segments, the older simple forecast still beat the new AI model — so I kept the simpler one and scrapped the replacement.</div>
+        <div class="build-box"><b>Problem</b>Huge photo libraries stall halfway through batch copies, while new AI sales forecasts tempt you to rip out simpler spreadsheets that are actually more accurate.</div>
+        <div class="build-box"><b>What AI &amp; Joe built</b>A reliable photo copier that never duplicates files on retry, plus a blind test pitting a new sales forecast prototype against the simpler existing baseline.</div>
+        <div class="build-box"><b>What Joe caught</b>When checked blind across 1,027 quiet winter rota segments, the older simple forecast still beat the new AI model — so I kept the simpler one and scrapped the replacement.</div>
         <div class="build-box"><b>How it was checked</b>Copied 65,959 unique photo IDs with 0 failures; kept the forecasting rule that only changes backed by real numbers ship.</div>
       </div>
     </article>
