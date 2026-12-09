@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workforce Planner case study · Cellar Door Hospitality</title>
+<meta name="description" content="How a pub GM built Workforce Planner to connect sales forecasts, wage targets and minimum service cover instead of guessing rotas in spreadsheets.">
+<meta property="og:title" content="Workforce Planner case study · Cellar Door Hospitality">
+<meta property="og:description" content="How a pub GM built Workforce Planner to connect sales forecasts, wage targets and minimum service cover instead of guessing rotas in spreadsheets.">
+<link rel="canonical" href="https://cellardoorhospitality.co.uk/work/workforce-planner/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cellar Door Hospitality">
+<meta property="og:url" content="https://cellardoorhospitality.co.uk/work/workforce-planner/">
+<meta property="og:image" content="https://cellardoorhospitality.co.uk/img/og/pub-rota-planner.png">
+<meta name="twitter:image" content="https://cellardoorhospitality.co.uk/img/og/pub-rota-planner.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://cellardoorhospitality.co.uk/#org","name":"Cellar Door Hospitality","url":"https://cellardoorhospitality.co.uk/","logo":"https://cellardoorhospitality.co.uk/img/icon-192.png","email":"joe@cellardoorhospitality.co.uk","founder":{"@type":"Person","name":"Joe Palombella","jobTitle":"Pub general manager"},"areaServed":"GB"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cellardoorhospitality.co.uk/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://cellardoorhospitality.co.uk/work/"},{"@type":"ListItem","position":3,"name":"Workforce Planner","item":"https://cellardoorhospitality.co.uk/work/workforce-planner/"}]}]}</script>
+<meta name="theme-color" content="#1C1F24">
+<link rel="icon" href="../../img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/AlfaSlabOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/WorkSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/WorkSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="../../" aria-label="Cellar Door Hospitality, home"><img src="../../img/wordmark-on-light.svg" alt="Cellar Door Hospitality" width="290" height="49"></a>
+    <nav aria-label="Main">
+      <a href="../../pub-audit/">Pub Audit</a>
+      <a href="../../compliance/">UK law &amp; guidance</a>
+      <a href="../../free-tools/">Free tools</a>
+      <a href="../../good-pub-guide/">Good Pub Guide</a>
+      <a href="../../guides/">Guides</a>
+      <a href="../../#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <a class="back" href="../">‹ All work</a>
+  <header class="title">
+    <h1>Workforce Planner: planning shifts around service cover, not guesswork</h1>
+    <div class="meta">
+      <div><b>Role</b>Product owner, operational designer and tester</div>
+      <div><b>Built with</b>JavaScript, Hatch UI, identical browser + local office-PC engine</div>
+      <div><b>Status</b>Live demo, free, no account needed</div>
+    </div>
+  </header>
+
+  <h2>The problem</h2>
+  <p>Building a weekly hospitality rota in a spreadsheet takes hours, and spreadsheets hide the one number that actually matters to guests: when a tighter wage percentage target forces cuts, which hours of busy service go unstaffed?</p>
+  <p>I wanted a practical tool where a pub, bar, restaurant or café manager sees forecast sales, wage budget, minimum safety cover and actual worked hours side by side — and can hand a tidy rota to the team in minutes.</p>
+
+  <h2>What it does</h2>
+  <figure class="shots">
+    <div class="screens single">
+      <img src="../../img/screens/workforce-planner.webp" alt="Workforce Planner rota board with wage target, forecast sales, minimum cover and colour-coded weekly shifts" width="960" height="688" loading="lazy">
+    </div>
+    <figcaption>Weekly rota board on the made-up sample venue, The Print House.</figcaption>
+  </figure>
+  <p>Managers enter whole-day Dry (food), Wet (drinks) and Other net sales forecasts (or use comparable weekday baselines), set a target wage percentage and minimum opening cover, and generate or drag-and-drop shifts across the week.</p>
+  <p>Once published, the week snapshots what was issued to staff, separates public team notes (like live music or bookings) from private manager notes, produces noticeboard PDF, WhatsApp PNG, text and HTML exports, tracks worked actuals and amendments, and writes a clean payroll CSV from Hours export.</p>
+
+  <h2>Decisions that mattered</h2>
+  <h3>Keep wage budget and service cover on the same line</h3>
+  <p>On the sample week (£19,647 sales at a 24% wage target), scheduled shifts meet every hard opening minimum while still showing 77 hours of uncovered peak demand. Lifting the target to 28% immediately closes much of that gap, turning abstract payroll percentages into a real operational choice.</p>
+
+  <h3>Replace internal jargon with plain floor language</h3>
+  <p>Early builds showed ten crowded tabs on first load, called uncovered minimum staffing "protected gap", used faint hard-to-spot role stripes, and ignored clicks on locked published weeks without explaining why.</p>
+  <p>Feedback and a fresh-eyes visitor review led directly to renaming "Minimum cover", adding a 1-minute guided demo with a clean two-path welcome screen, grouping daily vs venue tabs, sharpening role badge colours with a legend, and putting a Reopen draft button directly on locked published weeks.</p>
+
+  <h3>One rules engine for browser and local office PC</h3>
+  <p>Rather than maintain separate browser and desktop versions, both modes run from the same domain and accounting rules with portable JSON backup and restore between devices and zero external account required.</p>
+
+  <h2>Testing</h2>
+  <p>Every pay, VAT/net split, overnight handover, publish lock, forecast revision and team export rule is verified by <strong>44 automated logic tests</strong> across 144 synthetic venue-weeks plus <strong>5 full Chrome browser suites</strong> testing drag-and-drop, touch moves, mobile 390px layout, Hours export CSV, locked-week notices and the 1-minute guided demo.</p>
+
+  <h2>Result</h2>
+  <p>Built to prove that better rota tooling helps managers protect service standards instead of cutting staff blind. <a href="../../pub-rota-planner/">Read the full Pub &amp; hospitality rota planner guide</a> or try the live demo yourself.</p>
+
+  <div class="actions">
+    <a class="btn main" href="https://cellar-door-workforce-planner.pages.dev/">Try Workforce Planner (1-min demo)</a>
+    <a class="btn quiet" href="../../pub-rota-planner/">Overview &amp; guide</a>
+  </div>
+  <p class="muted" style="font-size: 14px; margin-top: 24px">Sample venue and shifts are completely fictional.</p>
+</main>
+
+<footer>
+  <img src="../../img/wordmark-centred.svg" alt="Cellar Door Hospitality" width="290" height="49">
+  <p class="sign">Built from the other side of the bar</p>
+  <p class="small"><a href="../../pub-audit/">Pub Audit</a> · <a href="../../pub-rota-planner/">Pub rota planner</a> · <a href="../../compliance/">UK law &amp; guidance</a> · <a href="../../free-tools/">Free tools</a> · <a href="https://joepalo.github.io/pub-ops-toolkit/">Pub Ops Toolkit</a> · <a href="../../good-pub-guide/">Good Pub Guide</a> · <a href="../../guides/">Guides</a></p>
+  <p class="small">© 2026 Joe Palombella · Cellar Door Hospitality · Wales · <a href="../../privacy/">Privacy and analytics</a> · <a href="../../#contact">Contact</a> · <a href="../../work/">Other projects</a></p>
+  <p class="small">Sample data only. Nothing here uses real company or staff information.</p>
+</footer>
+<script src="../../js/analytics.js" defer></script>
+</body>
+</html>
