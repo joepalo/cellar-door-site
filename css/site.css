@@ -229,6 +229,18 @@ label:has(> input[type=checkbox]) { display: inline-flex; align-items: center; g
 .cols-2 > * { padding: 22px 24px 18px 0; border-bottom: 1px solid var(--line-strong); }
 .cols-2 > .lead-tool { background: var(--raised); box-shadow: inset 5px 0 0 var(--pink); padding: 22px 24px 20px 22px; }
 .cols-2 > *:nth-child(even) { padding-left: 24px; padding-right: 0; border-left: 1px solid var(--line-strong); }
+.cols-2 h3 a { color: var(--ink); text-decoration: none; display: inline-block; }
+.cols-2 h3 a:hover { color: var(--pink-text); text-decoration: underline; text-underline-offset: 4px; }
+.card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 14px; }
+.btn-card { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 14px; border: 2px solid var(--ink); border-radius: 2px; background: var(--raised); color: var(--ink); font-size: 15px; font-weight: 700; text-decoration: none; }
+.btn-card:hover { background: var(--ink); color: var(--mustard); }
+.btn-card.primary { background: var(--ink); color: var(--mustard); box-shadow: 3px 3px 0 var(--orange); }
+.btn-card.primary:hover { background: #262A31; color: var(--mustard); }
+.btn-card.primary:active { transform: translate(1px, 1px); box-shadow: 2px 2px 0 var(--orange); }
+.card-link { font-size: 14.5px; font-weight: 600; }
+.shot-frame { margin: 0; }
+.shot-frame img { width: 100%; height: auto; display: block; border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); }
+.shot-frame figcaption { margin-top: 10px; font-size: 13.5px; color: var(--muted); }
 @media (max-width: 760px) {
   .cols-2 { grid-template-columns: 1fr; }
   .cols-2 > *:nth-child(even) { padding-left: 0; border-left: 0; }
