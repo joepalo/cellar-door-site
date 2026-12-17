@@ -22,7 +22,7 @@
 <link rel="preload" href="../fonts/WorkSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/WorkSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../css/site.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://cellardoorhospitality.co.uk/#org","name":"Cellar Door Hospitality","url":"https://cellardoorhospitality.co.uk/","logo":"https://cellardoorhospitality.co.uk/img/icon-192.png","email":"joe@cellardoorhospitality.co.uk","founder":{"@type":"Person","name":"Joe Palombella"},"areaServed":"GB"},{"@type":"WebApplication","name":"Workforce Planner (Pub & Hospitality Rota Planner)","url":"https://rota.cellardoorhospitality.co.uk/","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cellardoorhospitality.co.uk/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://cellardoorhospitality.co.uk/free-tools/"},{"@type":"ListItem","position":3,"name":"Pub & hospitality rota planner","item":"https://cellardoorhospitality.co.uk/pub-rota-planner/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this only work for pubs?","acceptedAnswer":{"@type":"Answer","text":"No. It starts with a sample pub so you can see every feature in under a minute, or you can click Set up my venue to enter your own rooms, roles, opening hours, pay rates and wet, dry or other sales splits for any pub, bar, restaurant, café or hotel."}},{"@type":"Question","name":"Do I need an account or paid subscription?","acceptedAnswer":{"@type":"Answer","text":"No. It is free to use in your browser with no sign-up, and everything you enter stays on your own device unless you export a backup JSON file or share a rota with your team."}},{"@type":"Question","name":"How does the wage target connect to service cover?","acceptedAnswer":{"@type":"Answer","text":"You enter your net sales forecast and your target wage percentage, plus the minimum cover required when open. Changing the wage target lets you regenerate shifts and immediately see whether cutting payroll creates unfilled service hours during busy periods."}},{"@type":"Question","name":"Can I send the finished rota to staff and export hours for payroll?","acceptedAnswer":{"@type":"Answer","text":"Yes. Once you publish a week you can print a noticeboard PDF grid, save a WhatsApp image, copy plain text, save a clean HTML sheet for staff, and export a worked-hours CSV file from Hours export."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://cellardoorhospitality.co.uk/#org","name":"Cellar Door Hospitality","url":"https://cellardoorhospitality.co.uk/","logo":"https://cellardoorhospitality.co.uk/img/icon-192.png","email":"joe@cellardoorhospitality.co.uk","founder":{"@type":"Person","name":"Joe Palombella"},"areaServed":"GB"},{"@type":"WebApplication","name":"Workforce Planner (Pub & Hospitality Rota Planner)","url":"https://rota.cellardoorhospitality.co.uk/","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cellardoorhospitality.co.uk/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://cellardoorhospitality.co.uk/free-tools/"},{"@type":"ListItem","position":3,"name":"Pub & hospitality rota planner","item":"https://cellardoorhospitality.co.uk/pub-rota-planner/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this only work for pubs?","acceptedAnswer":{"@type":"Answer","text":"No. It starts with a sample pub so you can see every feature in under a minute, or you can click Set up my venue to enter your own rooms, roles, opening hours, pay rates and wet, dry or other sales splits for any pub, bar, restaurant, café or hotel."}},{"@type":"Question","name":"Do I need an account or paid subscription?","acceptedAnswer":{"@type":"Answer","text":"No. It is free to use in your browser with no sign-up, and everything you enter stays on your own device unless you export a backup JSON file or share a rota with your team."}},{"@type":"Question","name":"How does the wage target connect to service cover?","acceptedAnswer":{"@type":"Answer","text":"You enter your net sales forecast, your target wage percentage and the minimum staffing required while open. Changing the wage target updates how much cover the budget can afford, not the minimum staffing requirement itself, so you can regenerate shifts and immediately see whether a tighter budget leaves extra forecast demand uncovered during busy periods."}},{"@type":"Question","name":"Can I send the finished rota to staff and export hours for payroll?","acceptedAnswer":{"@type":"Answer","text":"Yes. Once you publish a week you can print a noticeboard PDF grid, save a WhatsApp image, copy plain text, save a clean HTML sheet for staff, and export a worked-hours CSV file from Hours export."}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -48,6 +48,16 @@
   </header>
   <p class="actions"><a class="btn main" href="https://rota.cellardoorhospitality.co.uk/">Open Workforce Planner (1-min demo)</a> <a class="btn quiet" href="../work/workforce-planner/">How it was built</a></p>
 
+  <h2>A weekly example: The Print House (fictional pub)</h2>
+  <p>In the pre-loaded fictional sample week (£19,647 weekly forecast sales), scheduled wages sit at <strong>23.8%</strong> — under the <strong>24%</strong> wage target. The rota meets the demo’s staffing minimum during opening hours but is still 77 staff-hours short of forecast demand across the week.</p>
+  <figure class="flow" aria-label="Fictional Print House weekly example showing forecast sales, wage target, scheduled wages and uncovered forecast demand">
+    <div class="step"><b>Weekly sales (fictional)</b><span>£19,647</span></div><i aria-hidden="true">×</i>
+    <div class="step"><b>Wage target</b><span>24%</span></div><i aria-hidden="true">=</i>
+    <div class="step"><b>Scheduled week</b><span>304 h · 23.8%</span></div><i aria-hidden="true">→</i>
+    <div class="step hot"><b>Uncovered demand</b><span>77 h</span></div>
+    <figcaption>Fictional weekly example (<em>The Print House</em>, Mon–Sun). The rota meets the demo’s staffing minimum during opening hours but is still 77 staff-hours short of forecast demand across the week. Raise the wage target to 28% in the 1-minute demo to see how much extra cover the budget can afford — without changing minimum staffing requirements.</figcaption>
+  </figure>
+
   <figure class="shots">
     <div class="screens">
       <img src="../img/screens/workforce-planner.webp" alt="Workforce Planner weekly rota board showing shifts, colour legend, wage target and service cover" width="960" height="688" loading="lazy">
@@ -58,15 +68,6 @@
 
   <p>Most hospitality managers get told what percentage of sales they can spend on wages, then spend hours shuffling spreadsheet rows trying to keep the bar and pass covered without overspending. When payroll gets tight, the quiet temptation is to shave hours across the board without seeing where peak service falls apart.</p>
   <p>Workforce Planner puts forecast sales, your wage budget and your required service hours on the same screen so you can test the trade-off before publishing the week.</p>
-
-  <h2>Seeing the wage target vs service cover trade-off</h2>
-  <figure class="flow" aria-label="Example week showing forecast sales, wage budget and service cover">
-    <div class="step"><b>Forecast sales</b><span>£19,647</span></div><i aria-hidden="true">×</i>
-    <div class="step"><b>Target</b><span>24%</span></div><i aria-hidden="true">=</i>
-    <div class="step"><b>Scheduled</b><span>304 h · 23.8%</span></div><i aria-hidden="true">→</i>
-    <div class="step hot"><b>Service shortfall</b><span>77 h</span></div>
-    <figcaption>In the sample week, all open minimum cover floors are met, yet a 24% cap still leaves 77 hours of forecast demand uncovered. Raise the target to 28% in the 1-minute demo and watch the shortfall shrink immediately.</figcaption>
-  </figure>
 
   <h2>Works for any hospitality venue</h2>
   <p>The sample week loads a fictional food-led pub (<em>The Print House</em>) so newcomers can test changing the wage target in under a minute. Click <strong>Set up my venue</strong> at any time to start blank for your own site:</p>
@@ -80,7 +81,7 @@
   <ul>
     <li><b>Whole-day or half-hour sales forecasts:</b> enter a single day total or separate Dry (food), Wet (drinks) and Other net sales, or pull forward comparable weekday baselines.</li>
     <li><b>Drag-and-drop &amp; edge-resize rota board:</b> click any empty day cell on a draft week to add a shift, drag shifts between team members or days, and pull shift edges to extend or shorten hours.</li>
-    <li><b>Minimum cover floor:</b> tracks mandatory minimum staffing while open separately from peak-demand hours so safety and opening/closing cover are never quietly dropped.</li>
+    <li><b>Minimum staffing vs extra demand:</b> keeps mandatory minimum staffing while open separate from extra forecast demand during busy periods, so opening and closing cover are never quietly dropped when budgets tighten.</li>
     <li><b>Weekly &amp; day notes:</b> log quiz nights, bank holidays or private bookings on each day, choosing whether a note is visible to the <strong>Team</strong> on exports or kept <strong>Managers only</strong>.</li>
     <li><b>Export to team &amp; Hours export:</b> once published, generate a printable A4 noticeboard grid, a WhatsApp-ready PNG image, plain text summary or staff view, plus a payroll-ready worked hours export and portable <code>.json</code> backup/restore.</li>
   </ul>
