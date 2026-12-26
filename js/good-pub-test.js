@@ -71,6 +71,8 @@
   }
 
   function render() {
+    // The same score and action buttons are rebuilt in the same order.
+    var focusIndex = Array.prototype.indexOf.call(mount.querySelectorAll('button'), document.activeElement);
     while (mount.firstChild) mount.removeChild(mount.firstChild);
 
     var intro = el(
@@ -131,7 +133,7 @@
     var cols = el('div', 'test-cols');
 
     var sBox = el('div', 'test-box');
-    sBox.appendChild(el('h4', '', 'Three strengths to recognise'));
+    sBox.appendChild(el('h3', '', 'Three strengths to recognise'));
     var sList = el('ul');
     var topStrengths = strengths.slice(0, 3);
     if (topStrengths.length === 0) {
@@ -143,7 +145,7 @@
     cols.appendChild(sBox);
 
     var aBox = el('div', 'test-box');
-    aBox.appendChild(el('h4', '', 'Three actions to own'));
+    aBox.appendChild(el('h3', '', 'Three actions to own'));
     var aList = el('ul');
     var topActions = actions.slice(0, 3);
     if (topActions.length === 0) {
@@ -174,6 +176,8 @@
     summary.appendChild(btnRow);
 
     mount.appendChild(summary);
+    var btns = mount.querySelectorAll('button');
+    if (focusIndex >= 0 && btns[focusIndex]) btns[focusIndex].focus({ preventScroll: true });
   }
 
   render();
