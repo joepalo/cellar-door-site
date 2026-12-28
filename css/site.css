@@ -187,8 +187,12 @@ footer .small { font-size: 13px; color: var(--muted); margin: 4px 0; }
 .doc header.title.has-badge > * { grid-column: 1; }
 .doc header.title.has-badge .badge-tool { grid-column: 2; grid-row: 1 / span 2; width: 170px; height: auto; transform: rotate(-3deg); filter: drop-shadow(5px 5px 0 rgba(28,31,36,.9)); }
 @media (max-width: 620px) {
+  .doc { padding-top: 20px; }
+  .doc header.title { padding-top: 12px; margin-bottom: 14px; }
   .doc header.title.has-badge { grid-template-columns: 1fr; }
-  .doc header.title.has-badge .badge-tool { grid-column: 1; grid-row: auto; width: 128px; margin: 4px 0 10px; order: -1; }
+  .doc header.title.has-badge .badge-tool { grid-column: 1; grid-row: auto; width: 84px; margin: 0 0 8px; order: -1; }
+  .doc .lead { font-size: 16.5px; margin-top: 8px; }
+  .doc .actions { margin: 14px 0 8px; gap: 10px; }
 }
 .doc figure.shots .phones img { height: auto; }
 .doc figure.shots .phones.n2 img { width: 44%; max-width: 230px; }
