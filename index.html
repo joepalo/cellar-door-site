@@ -114,6 +114,33 @@
           </div>
         </div>
       </div>
+      <nav class="loop-strip" aria-label="Connected weekly operating loop">
+        <a class="loop-step" href="https://rota.cellardoorhospitality.co.uk/">
+          <span class="loop-num">1 · Forecast</span>
+          <strong>Sales &amp; events</strong>
+          <span class="loop-sub">Whole-day Wet/Dry/Other &amp; match-day boosts</span>
+        </a>
+        <a class="loop-step" href="https://rota.cellardoorhospitality.co.uk/">
+          <span class="loop-num">2 · Rota</span>
+          <strong>Shifts vs cover</strong>
+          <span class="loop-sub">Wage target trade-offs, U18 checks &amp; team export</span>
+        </a>
+        <a class="loop-step" href="https://audit.cellardoorhospitality.co.uk/">
+          <span class="loop-num">3 · Audit</span>
+          <strong>Standards offline</strong>
+          <span class="loop-sub">181 checks, photos, critical overrides &amp; PDF</span>
+        </a>
+        <a class="loop-step" href="https://compliance.cellardoorhospitality.co.uk/">
+          <span class="loop-num">4 · UK law</span>
+          <strong>Source-backed check</strong>
+          <span class="loop-sub">4 nations, 999 first, auto-pause on changes</span>
+        </a>
+        <a class="loop-step" href="https://joepalo.github.io/pub-ops-toolkit/">
+          <span class="loop-num">5 · Review</span>
+          <strong>Actuals &amp; briefing</strong>
+          <span class="loop-sub">Takings, payroll hours CSV, shift brief &amp; exceptions</span>
+        </a>
+      </nav>
     </div>
   </section>
 
@@ -123,10 +150,26 @@
         <h2>Plan rotas around service cover</h2>
         <p>Start with your weekly sales forecast — whole-day or half-hour across Wet drinks, Dry food and Other takings — then set your wage percentage target. Changing the wage target updates how much cover the budget can afford — not the minimum staffing requirement itself — so you can see straight away where cutting hours leaves busy periods short.</p>
         <p>Drag, resize or click cells to schedule shifts, add day and team notes, compare actual takings, and export to your team when ready. Everything saves in your browser with JSON backup and restore.</p>
-        <div class="facts">
-          <div><strong>+£777</strong><span>scheduled wages from £4,680 to £5,457 on £19,647 fictional weekly sales</span></div>
-          <div><strong>+52 h</strong><span>paid cover raised from 304 h to 356 h on the fictional sample week</span></div>
-          <div><strong>−39.5 h</strong><span>uncovered forecast demand cut from 77 h to 37.5 h at a 28% target</span></div>
+        <div class="wage-sim" aria-label="Interactive wage target vs service cover example">
+          <div class="wage-sim-head">
+            <label for="wageTargetSlider">Try the wage target (fictional week)</label>
+            <span class="wage-sim-value" id="simTarget" aria-live="polite">24%</span>
+          </div>
+          <input type="range" id="wageTargetSlider" min="20" max="30" step="1" value="24" aria-valuetext="24% target: £4,680 wages, 304 h paid, 77 h short of forecast demand">
+          <div class="wage-sim-presets" role="group" aria-label="Quick wage targets">
+            <button type="button" class="sim-preset" data-sim-preset="20" aria-pressed="false">20% tight</button>
+            <button type="button" class="sim-preset" data-sim-preset="24" aria-pressed="true">24% base</button>
+            <button type="button" class="sim-preset" data-sim-preset="28" aria-pressed="false">28% peak</button>
+            <button type="button" class="sim-preset" data-sim-preset="30" aria-pressed="false">30% full</button>
+          </div>
+          <div class="wage-sim-facts">
+            <div><strong id="simCost">£4,680</strong><span id="simCostNote">23.82% of £19,647<br>Baseline (24%)</span></div>
+            <div><strong id="simPaid">304 h</strong><span id="simPaidNote">Paid shift hours<br>Baseline (24%)</span></div>
+            <div><strong id="simShort">77 h</strong><span id="simShortNote">79% of 362 h covered<br>Baseline (24%)</span></div>
+          </div>
+          <div class="wage-sim-meter" aria-hidden="true"><div id="simCoverFill" style="width: 79%"></div></div>
+          <p class="wage-sim-summary" id="simSummary">At 24%, the rota meets minimum staffing during opening hours, yet still leaves 77 h of busy-period forecast demand uncovered.</p>
+          <p class="wage-sim-note">Exact output from the live Workforce Planner rules engine on fictional venue <em>The Print House</em> (£19,646.80 net sales ex VAT, 362 h forecast demand, 0 h below minimum cover).</p>
         </div>
         <div class="actions" style="margin-top: 8px">
           <a class="btn main" href="https://rota.cellardoorhospitality.co.uk/">Open Workforce Planner</a>
@@ -198,7 +241,7 @@
         <li><b>Managers developed</b><span>Six now GMs</span></li>
         <li><b>Own venue</b><span>The Cellar Door, Llangollen, 2018</span></li>
         <li><b>Systems training</b><span>Trained venue teams nationwide</span></li>
-        <li><b>Built &amp; verified</b><span>9 tools, 780+ automated checks</span></li>
+        <li><b>Built &amp; verified</b><span>9 tools, 810+ hospitality checks</span></li>
       </ul>
     </div>
   </section>
@@ -209,7 +252,7 @@
       <div class="contact-grid">
         <div class="contact-card">
           <h3>Running a venue?</h3>
-          <p>If you've tried Workforce Planner, Pub Audit or the free tools and spotted something clunky or missing on shift, email me — real feedback shapes what gets fixed next.</p>
+          <p>Running an independent pub and want to pilot Workforce Planner or Pub Audit on a real week? Email me — real shift feedback shapes what gets fixed next.</p>
           <p><a class="big" href="mailto:joe@cellardoorhospitality.co.uk">joe@<wbr>cellardoorhospitality.co.uk</a></p>
         </div>
         <div class="contact-card">
@@ -229,6 +272,7 @@
   <p class="small">© 2026 Joe Palombella · Cellar Door Hospitality · Wales · <a href="privacy/">Privacy and analytics</a> · <a href="terms/">Terms</a> · <a href="#contact">Contact</a> · <a href="work/">Other projects</a></p>
   <p class="small">Sample data only. Nothing here uses real company or staff information.</p>
 </footer>
+<script src="js/wage-slider.js" defer></script>
 <script src="js/analytics.js" defer></script>
 </body>
 </html>

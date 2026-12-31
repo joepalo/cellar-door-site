@@ -67,7 +67,20 @@
 
   <h2>Decisions that mattered</h2>
   <h3>Keep wage budget and service cover on the same line</h3>
-  <p>On the fictional weekly sample (<em>The Print House</em>, £19,646.80 net forecast sales at a 24% wage target, £4,715.23 budget), scheduled wages sit at £4,680.00 (23.82%). The rota meets the demo’s staffing minimum during opening hours but is still 77 staff-hours short of forecast demand across the week. Lifting the target to 28% (£5,501.10 budget) shows how much extra cover the budget can afford without changing minimum staffing requirements.</p>
+  <p>On the fictional weekly sample (<em>The Print House</em>, £19,646.80 net forecast sales, 362 h forecast demand, 0 h below minimum cover), shifting the wage target shows exactly what gets cut or gained — computed deterministically from the live rules engine:</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th scope="col">Target %</th><th scope="col">Wage budget</th><th scope="col">Scheduled cost</th><th scope="col">Actual %</th><th scope="col">Paid hours</th><th scope="col">Uncovered demand</th></tr></thead>
+    <tbody>
+      <tr><td><strong>20%</strong> (tight)</td><td>£3,929.36</td><td>£3,905.60</td><td>19.88%</td><td>252 h</td><td>124 h short</td></tr>
+      <tr><td><strong>24%</strong> (baseline)</td><td>£4,715.23</td><td>£4,680.00</td><td>23.82%</td><td>304 h</td><td>77 h short</td></tr>
+      <tr><td><strong>28%</strong> (peak cover)</td><td>£5,501.10</td><td>£5,457.40</td><td>27.78%</td><td>356 h</td><td>37.5 h short</td></tr>
+      <tr><td><strong>30%</strong> (fuller cover)</td><td>£5,894.04</td><td>£5,878.20</td><td>29.92%</td><td>384 h</td><td>22 h short</td></tr>
+    </tbody>
+  </table></div>
+  <div class="proof-boundary">
+    <strong>Honest evidence boundary</strong>
+    <p>All numbers above come from a fictional sample venue (<em>The Print House</em>) run through the live planner engine — not a claim of measured real-pub savings yet. Looking for 1–2 independent pubs to run a short live pilot.</p>
+  </div>
 
   <h3>Replace internal jargon with plain floor language</h3>
   <p>Early builds showed ten crowded tabs on first load, called uncovered minimum staffing "protected gap", used faint hard-to-spot role stripes, and ignored clicks on locked published weeks without explaining why.</p>
